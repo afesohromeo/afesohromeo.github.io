@@ -134,7 +134,7 @@ class FrenchStrings extends Strings {
     ),
     ProjectId.pluslocate => const ProjectText(
       kind: 'Application mobile',
-      problem: "Beaucoup de lieux au Cameroun n'ont pas d'adresse à partager.",
+      problem: "Beaucoup de lieux n'ont pas d'adresse précise à partager.",
       built:
           "Une application Flutter qui trouve, enregistre et partage n'importe "
           'quel lieu sous forme de Plus Code, en anglais et en français.',
