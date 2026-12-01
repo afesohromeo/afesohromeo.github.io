@@ -37,7 +37,9 @@ void main() {
       testServer('then the email address is nowhere in the HTML', (tester) async {
         final body = (await get(tester)).body;
 
-        expect(body, isNot(contains('@gmail.com')));
+        // Not even its two halves: View source (step 4) must never show the
+        // code that joins them.
+        expect(body, isNot(contains('gmail.com')));
         expect(body, isNot(contains('afesohromeo@')));
         expect(body, isNot(contains('mailto:')));
       });

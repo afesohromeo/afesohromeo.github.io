@@ -11,6 +11,9 @@ const lineColor = Color('#262A31');
 const strongLineColor = Color('#323741');
 const accentColor = Color('#D4B03C');
 
+/// Under code (View source): darker than the page, so code reads as a layer.
+const codeGroundColor = Color('#090B0E');
+
 const headingFont = FontFamily.list([FontFamily('Space Grotesk'), FontFamilies.sansSerif]);
 const bodyFont = FontFamily.list([FontFamily('Inter'), FontFamilies.systemUi, FontFamilies.sansSerif]);
 const monoFont = FontFamily.list([FontFamily('JetBrains Mono'), FontFamilies.monospace]);

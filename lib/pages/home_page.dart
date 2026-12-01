@@ -5,7 +5,9 @@ import '../components/intro.dart';
 import '../components/shipped_strip.dart';
 import '../components/site_footer.dart';
 import '../components/site_header.dart';
+import '../components/source_panel.dart';
 import '../components/tools_section.dart';
+import '../content/source_views.dart';
 import '../l10n/strings.dart';
 import '../site.dart';
 
@@ -34,9 +36,14 @@ class HomePage extends StatelessComponent {
       ),
       SiteHeader(strings: strings),
       main_([
+        // Each section is followed by its View source panel, hidden until the
+        // switch in the header is on (step 4).
         Intro(strings: strings),
+        SourcePanel(source: introSource, strings: strings),
         ToolsSection(strings: strings),
+        SourcePanel(source: toolsSource, strings: strings),
         ShippedStrip(strings: strings),
+        SourcePanel(source: shippedSource, strings: strings),
       ]),
       SiteFooter(strings: strings),
     ]);

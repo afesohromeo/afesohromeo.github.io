@@ -3,8 +3,9 @@ import 'package:jaspr/jaspr.dart';
 
 import '../l10n/strings.dart';
 import '../styles/theme.dart';
+import 'view_source_toggle.dart';
 
-/// The logo, the name, and the EN | FR switch.
+/// The logo, the name, the View source switch, and the EN | FR switch.
 class SiteHeader extends StatelessComponent {
   const SiteHeader({required this.strings, super.key});
 
@@ -17,25 +18,28 @@ class SiteHeader extends StatelessComponent {
         img(src: '/images/logo.jpg', alt: 'Afesoh Romeo logo', width: 56, height: 56),
         span([.text('Afesoh Romeo')]),
       ]),
-      // One link per language. They are links, not buttons: each language is
-      // its own page (D-2), so switching is going to another address.
-      nav(
-        classes: 'language-switch',
-        attributes: {'aria-label': 'Language / Langue'},
-        [
-          for (final language in Strings.all)
-            a(
-              href: language.homePath,
-              attributes: {
-                'hreflang': language.languageCode,
-                'lang': language.languageCode,
-                'aria-label': language.languageName,
-                if (language == strings) 'aria-current': 'page',
-              },
-              [.text(language.languageCode.toUpperCase())],
-            ),
-        ],
-      ),
+      div(classes: 'header-actions', [
+        ViewSourceToggle(languageCode: strings.languageCode),
+        // One link per language. They are links, not buttons: each language is
+        // its own page (D-2), so switching is going to another address.
+        nav(
+          classes: 'language-switch',
+          attributes: {'aria-label': 'Language / Langue'},
+          [
+            for (final language in Strings.all)
+              a(
+                href: language.homePath,
+                attributes: {
+                  'hreflang': language.languageCode,
+                  'lang': language.languageCode,
+                  'aria-label': language.languageName,
+                  if (language == strings) 'aria-current': 'page',
+                },
+                [.text(language.languageCode.toUpperCase())],
+              ),
+          ],
+        ),
+      ]),
     ]);
   }
 
@@ -68,6 +72,7 @@ class SiteHeader extends StatelessComponent {
         radius: .circular(14.px),
         raw: {'object-fit': 'cover'},
       ),
+      css('.header-actions').styles(display: .flex, alignItems: .center, gap: .all(12.px)),
       // EN | FR: a rounded pill; the current language is filled.
       css('.language-switch', [
         css('&').styles(

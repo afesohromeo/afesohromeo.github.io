@@ -90,4 +90,13 @@ abstract class Strings {
   String get shippedHeading;
   String get builtWithLabel;
   String get sourceLinkLabel;
+
+  // View source (step 4).
+  String get viewSourceLabel;
+
+  /// The caption of each code panel, before the file's path.
+  String get sourcePanelLabel;
+
+  /// Which lines of the file a panel shows, such as "lines 128–145".
+  String sourceLinesLabel(int first, int last);
 }

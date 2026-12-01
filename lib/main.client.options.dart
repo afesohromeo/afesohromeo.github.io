@@ -12,6 +12,8 @@ import 'package:portfolio/components/copy_command.dart'
     deferred as _copy_command;
 import 'package:portfolio/components/email_buttons.dart'
     deferred as _email_buttons;
+import 'package:portfolio/components/view_source_toggle.dart'
+    deferred as _view_source_toggle;
 
 /// Default [ClientOptions] for use with your Jaspr project.
 ///
@@ -49,6 +51,12 @@ ClientOptions get defaultClientOptions => ClientOptions(
         languageCode: p['languageCode'] as String,
       ),
       loader: _project_stage.loadLibrary,
+    ),
+    'view_source_toggle': ClientLoader(
+      (p) => _view_source_toggle.ViewSourceToggle(
+        languageCode: p['languageCode'] as String,
+      ),
+      loader: _view_source_toggle.loadLibrary,
     ),
   },
 );

@@ -103,6 +103,13 @@ class EnglishStrings extends Strings {
   String get sourceLinkLabel => 'Source on GitHub';
 
   @override
+  String get viewSourceLabel => 'View source';
+  @override
+  String get sourcePanelLabel => 'Code behind this section';
+  @override
+  String sourceLinesLabel(int first, int last) => 'lines $first–$last';
+
+  @override
   ProjectText project(ProjectId id) => switch (id) {
     ProjectId.plotwatch => const ProjectText(
       kind: 'Full-stack Dart',
