@@ -1,10 +1,6 @@
 import 'package:jaspr/dom.dart';
 import 'package:jaspr/jaspr.dart';
-
-import '../../content/project.dart';
-import '../../content/projects.dart';
-import '../../l10n/strings.dart';
-import '../../styles/theme.dart';
+import 'package:portfolio/portfolio.dart';
 
 /// One button per project. The pressed one is the project on show.
 ///

@@ -5,9 +5,7 @@ import 'dart:io';
 
 import 'package:jaspr/dom.dart';
 import 'package:jaspr_test/server_test.dart';
-import 'package:portfolio/components/email_buttons.dart';
-import 'package:portfolio/l10n/strings.dart';
-import 'package:portfolio/site.dart';
+import 'package:portfolio/portfolio.dart';
 import 'package:portfolio/site_document.dart';
 
 // Plan: doc/01-site-plan.md §1 (contact in the opening) and D-5 (the email

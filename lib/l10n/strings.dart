@@ -1,12 +1,4 @@
-import '../content/project.dart';
-import '../content/tools.dart';
-import 'en.dart';
-import 'fr.dart';
-import 'project_text.dart';
-import 'tool_text.dart';
-
-export 'project_text.dart';
-export 'tool_text.dart';
+import 'package:portfolio/portfolio.dart';
 
 /// Every piece of text on the site (doc/01-site-plan.md, D-3).
 ///

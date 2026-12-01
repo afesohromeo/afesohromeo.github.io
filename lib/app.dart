@@ -1,8 +1,6 @@
 import 'package:jaspr/jaspr.dart';
 import 'package:jaspr_router/jaspr_router.dart';
-
-import 'l10n/strings.dart';
-import 'pages/home_page.dart';
+import 'package:portfolio/portfolio.dart';
 
 /// One page per language (doc/01-site-plan.md, D-2).
 class App extends StatelessComponent {

@@ -2,14 +2,8 @@ import 'dart:async';
 
 import 'package:jaspr/dom.dart';
 import 'package:jaspr/jaspr.dart';
+import 'package:portfolio/portfolio.dart';
 import 'package:universal_web/web.dart' as web;
-
-import '../../content/project.dart';
-import '../../content/projects.dart';
-import '../../l10n/strings.dart';
-import '../../styles/theme.dart';
-import 'project_buttons.dart';
-import 'project_panel.dart';
 
 /// The stage: the project buttons, and the selected project's panel
 /// (doc/01-site-plan.md, step 2).

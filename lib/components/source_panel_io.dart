@@ -2,11 +2,7 @@ import 'dart:io';
 
 import 'package:jaspr/dom.dart';
 import 'package:jaspr/jaspr.dart';
-
-import '../content/source_excerpt.dart';
-import '../l10n/strings.dart';
-import '../site.dart';
-import '../styles/theme.dart';
+import 'package:portfolio/portfolio.dart';
 
 /// A View source panel: the real code behind the section above it, read from
 /// the repository while the site is built (doc/01-site-plan.md, step 4, D-4).

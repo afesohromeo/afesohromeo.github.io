@@ -1,9 +1,6 @@
 import 'package:jaspr/dom.dart';
 import 'package:jaspr/jaspr.dart';
-
-import '../l10n/strings.dart';
-import '../site.dart';
-import '../styles/theme.dart';
+import 'package:portfolio/portfolio.dart';
 
 /// The logo, the year, how the site is built, and its source
 /// (doc/01-site-plan.md §1).

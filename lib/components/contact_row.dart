@@ -1,10 +1,6 @@
 import 'package:jaspr/dom.dart';
 import 'package:jaspr/jaspr.dart';
-
-import '../l10n/strings.dart';
-import '../site.dart';
-import '../styles/theme.dart';
-import 'email_buttons.dart';
+import 'package:portfolio/portfolio.dart';
 
 /// Email, GitHub, LinkedIn and the CV, then a line (doc/01-site-plan.md §1).
 /// In [Intro] it heads the left column, beside the device.

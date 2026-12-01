@@ -5,10 +5,7 @@ import 'dart:io';
 
 import 'package:jaspr/jaspr.dart';
 import 'package:jaspr_test/server_test.dart';
-import 'package:portfolio/components/view_source_toggle.dart';
-import 'package:portfolio/content/source_views.dart';
-import 'package:portfolio/l10n/strings.dart';
-import 'package:portfolio/site.dart';
+import 'package:portfolio/portfolio.dart';
 import 'package:portfolio/site_document.dart';
 
 // Plan: doc/01-site-plan.md, step 4 and D-4: a switch in the header shows,

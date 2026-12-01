@@ -1,6 +1,4 @@
-import '../content/project.dart';
-import '../content/tools.dart';
-import 'strings.dart';
+import 'package:portfolio/portfolio.dart';
 
 class FrenchStrings extends Strings {
   const FrenchStrings();

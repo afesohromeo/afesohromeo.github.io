@@ -1,8 +1,6 @@
 import 'package:jaspr/dom.dart';
 import 'package:jaspr/jaspr.dart';
-
-import '../l10n/strings.dart';
-import '../styles/theme.dart';
+import 'package:portfolio/portfolio.dart';
 
 /// The opening: who this is, in one line (doc/01-site-plan.md §1).
 ///

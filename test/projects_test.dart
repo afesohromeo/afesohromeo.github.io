@@ -4,9 +4,7 @@ library;
 import 'dart:io';
 
 import 'package:jaspr_test/jaspr_test.dart';
-import 'package:portfolio/content/project.dart';
-import 'package:portfolio/content/projects.dart';
-import 'package:portfolio/l10n/strings.dart';
+import 'package:portfolio/portfolio.dart';
 
 // Plan: doc/01-site-plan.md, step 2, D-11 (browser and phone) and D-13
 // (project text in Strings, screenshots named by one rule).

@@ -2,10 +2,8 @@ import 'dart:async';
 
 import 'package:jaspr/dom.dart';
 import 'package:jaspr/jaspr.dart';
+import 'package:portfolio/portfolio.dart';
 import 'package:universal_web/web.dart' as web;
-
-import '../l10n/strings.dart';
-import '../styles/theme.dart';
 
 /// A terminal command with a Copy button (doc/01-site-plan.md, step 3).
 ///

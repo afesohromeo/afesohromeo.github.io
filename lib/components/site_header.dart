@@ -1,9 +1,6 @@
 import 'package:jaspr/dom.dart';
 import 'package:jaspr/jaspr.dart';
-
-import '../l10n/strings.dart';
-import '../styles/theme.dart';
-import 'view_source_toggle.dart';
+import 'package:portfolio/portfolio.dart';
 
 /// The logo, the name, the View source switch, and the EN | FR switch.
 class SiteHeader extends StatelessComponent {

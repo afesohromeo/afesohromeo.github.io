@@ -1,4 +1,4 @@
-import 'source_excerpt.dart';
+import 'package:portfolio/portfolio.dart';
 
 // The code View source shows under each section (doc/01-site-plan.md, D-4).
 // One meaningful declaration per section, not whole files: the files also

@@ -1,10 +1,6 @@
 import 'package:jaspr/dom.dart';
 import 'package:jaspr/jaspr.dart';
-
-import '../content/tools.dart';
-import '../l10n/strings.dart';
-import '../styles/theme.dart';
-import 'copy_command.dart';
+import 'package:portfolio/portfolio.dart';
 
 /// "Tools for developers": one terminal-style card per tool
 /// (doc/01-site-plan.md §1 and step 3).

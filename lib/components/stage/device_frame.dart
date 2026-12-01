@@ -1,9 +1,6 @@
 import 'package:jaspr/dom.dart';
 import 'package:jaspr/jaspr.dart';
-
-import '../../content/project.dart';
-import '../../l10n/strings.dart';
-import '../../styles/theme.dart';
+import 'package:portfolio/portfolio.dart';
 
 /// A project's screenshots in their device: a phone, or a browser window with
 /// a phone over its corner (D-11), and the slide's caption underneath.

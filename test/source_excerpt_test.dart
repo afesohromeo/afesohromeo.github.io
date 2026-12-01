@@ -1,5 +1,5 @@
 import 'package:jaspr_test/jaspr_test.dart';
-import 'package:portfolio/content/source_excerpt.dart';
+import 'package:portfolio/portfolio.dart';
 
 // Plan: doc/01-site-plan.md, D-4: View source shows the real code, cut from
 // the file when the site is built.

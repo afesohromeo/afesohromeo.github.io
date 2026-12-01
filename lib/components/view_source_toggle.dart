@@ -1,9 +1,7 @@
 import 'package:jaspr/dom.dart';
 import 'package:jaspr/jaspr.dart';
+import 'package:portfolio/portfolio.dart';
 import 'package:universal_web/web.dart' as web;
-
-import '../l10n/strings.dart';
-import '../styles/theme.dart';
 
 /// The "</> View source" switch in the header (doc/01-site-plan.md, step 4).
 ///

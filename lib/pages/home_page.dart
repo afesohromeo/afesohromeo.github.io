@@ -1,15 +1,6 @@
 import 'package:jaspr/dom.dart';
 import 'package:jaspr/jaspr.dart';
-
-import '../components/intro.dart';
-import '../components/shipped_strip.dart';
-import '../components/site_footer.dart';
-import '../components/site_header.dart';
-import '../components/source_panel.dart';
-import '../components/tools_section.dart';
-import '../content/source_views.dart';
-import '../l10n/strings.dart';
-import '../site.dart';
+import 'package:portfolio/portfolio.dart';
 
 /// The whole site: one page, in the language of [strings].
 class HomePage extends StatelessComponent {

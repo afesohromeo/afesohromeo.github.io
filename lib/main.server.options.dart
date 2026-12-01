@@ -22,7 +22,7 @@ import 'package:portfolio/components/intro.dart' as _intro;
 import 'package:portfolio/components/shipped_strip.dart' as _shipped_strip;
 import 'package:portfolio/components/site_footer.dart' as _site_footer;
 import 'package:portfolio/components/site_header.dart' as _site_header;
-import 'package:portfolio/components/source_panel.dart' as _source_panel;
+import 'package:portfolio/components/source_panel_io.dart' as _source_panel_io;
 import 'package:portfolio/components/tools_section.dart' as _tools_section;
 import 'package:portfolio/components/view_source_toggle.dart'
     as _view_source_toggle;
@@ -75,7 +75,7 @@ ServerOptions get defaultServerOptions => ServerOptions(
     ..._shipped_strip.ShippedStrip.styles,
     ..._site_footer.SiteFooter.styles,
     ..._site_header.SiteHeader.styles,
-    ..._source_panel.SourcePanel.styles,
+    ..._source_panel_io.SourcePanel.styles,
     ..._tools_section.ToolsSection.styles,
     ..._view_source_toggle.ViewSourceToggle.styles,
     ..._device_frame.DeviceFrame.styles,

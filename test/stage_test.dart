@@ -4,10 +4,7 @@ library;
 import 'package:jaspr/dom.dart';
 import 'package:jaspr/jaspr.dart';
 import 'package:jaspr_test/server_test.dart';
-import 'package:portfolio/components/stage/project_stage.dart';
-import 'package:portfolio/content/project.dart';
-import 'package:portfolio/content/projects.dart';
-import 'package:portfolio/l10n/strings.dart';
+import 'package:portfolio/portfolio.dart';
 import 'package:portfolio/site_document.dart';
 
 // Plan: doc/01-site-plan.md, step 2, D-11 (browser and phone) and D-12

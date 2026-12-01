@@ -1,8 +1,6 @@
 import 'package:jaspr/dom.dart';
 import 'package:jaspr/server.dart';
-
-import 'app.dart';
-import 'styles/theme.dart';
+import 'package:portfolio/portfolio.dart';
 
 /// The HTML document every page is rendered into: the `<head>` shared by all
 /// pages, and the [App] in the body. Pages add their own head tags (title,
