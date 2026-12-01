@@ -42,4 +42,16 @@ List<StyleRule> get globalStyles => [
   css('a:focus-visible, button:focus-visible').styles(
     outline: .new(color: accentColor, style: .solid, width: OutlineWidth(2.px), offset: 3.px),
   ),
+  // The page's only movement besides the slideshow: links and buttons fade
+  // their colours on hover and focus (doc/01-site-plan.md, step 5, item 8).
+  css('a, button').styles(
+    transition: Transition.combine([
+      for (final property in ['color', 'background-color', 'border-color'])
+        Transition(property, duration: const Duration(milliseconds: 150)),
+    ]),
+  ),
+  // None at all for visitors who ask their device for less motion.
+  css.media(MediaQuery.raw('(prefers-reduced-motion: reduce)'), [
+    css('a, button').styles(transition: Transition.unset),
+  ]),
 ];
