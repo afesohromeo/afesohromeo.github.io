@@ -4,7 +4,7 @@ library;
 import 'dart:io';
 
 import 'package:jaspr_test/server_test.dart';
-import 'package:portfolio/l10n/strings.dart';
+import 'package:portfolio/portfolio.dart';
 import 'package:portfolio/site_document.dart';
 
 // Plan: doc/01-site-plan.md, step 1 and D-2 (English at /, French at /fr/).

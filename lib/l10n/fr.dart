@@ -1,6 +1,4 @@
-import '../content/project.dart';
-import '../content/tools.dart';
-import 'strings.dart';
+import 'package:portfolio/portfolio.dart';
 
 class FrenchStrings extends Strings {
   const FrenchStrings();
@@ -102,6 +100,13 @@ class FrenchStrings extends Strings {
   String get builtWithLabel => 'Construit avec Jaspr, en Dart.';
   @override
   String get sourceLinkLabel => 'Code source sur GitHub';
+
+  @override
+  String get viewSourceLabel => 'Voir le code';
+  @override
+  String get sourcePanelLabel => 'Le code de cette section';
+  @override
+  String sourceLinesLabel(int first, int last) => 'lignes $first à $last';
 
   @override
   ProjectText project(ProjectId id) => switch (id) {

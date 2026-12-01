@@ -1,4 +1,4 @@
-import 'project.dart';
+import 'package:portfolio/portfolio.dart';
 
 /// The projects on the stage, in the order of their buttons.
 const projects = [

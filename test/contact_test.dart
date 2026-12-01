@@ -5,9 +5,7 @@ import 'dart:io';
 
 import 'package:jaspr/dom.dart';
 import 'package:jaspr_test/server_test.dart';
-import 'package:portfolio/components/email_buttons.dart';
-import 'package:portfolio/l10n/strings.dart';
-import 'package:portfolio/site.dart';
+import 'package:portfolio/portfolio.dart';
 import 'package:portfolio/site_document.dart';
 
 // Plan: doc/01-site-plan.md §1 (contact in the opening) and D-5 (the email
@@ -37,7 +35,9 @@ void main() {
       testServer('then the email address is nowhere in the HTML', (tester) async {
         final body = (await get(tester)).body;
 
-        expect(body, isNot(contains('@gmail.com')));
+        // Not even its two halves: View source (step 4) must never show the
+        // code that joins them.
+        expect(body, isNot(contains('gmail.com')));
         expect(body, isNot(contains('afesohromeo@')));
         expect(body, isNot(contains('mailto:')));
       });

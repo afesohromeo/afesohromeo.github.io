@@ -1,8 +1,6 @@
 import 'package:jaspr/dom.dart';
 import 'package:jaspr/jaspr.dart';
-
-import '../l10n/strings.dart';
-import '../styles/theme.dart';
+import 'package:portfolio/portfolio.dart';
 
 /// The logo, the year, how the site is built, and its source
 /// (doc/01-site-plan.md §1).
@@ -10,9 +8,6 @@ class SiteFooter extends StatelessComponent {
   const SiteFooter({required this.strings, super.key});
 
   final Strings strings;
-
-  /// This site's own repository.
-  static const sourceUrl = 'https://github.com/afesohromeo/afesohromeo.github.io';
 
   @override
   Component build(BuildContext context) {

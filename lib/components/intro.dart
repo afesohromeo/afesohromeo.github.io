@@ -1,11 +1,6 @@
 import 'package:jaspr/dom.dart';
 import 'package:jaspr/jaspr.dart';
-
-import '../l10n/strings.dart';
-import '../styles/theme.dart';
-import 'contact_row.dart';
-import 'hero.dart';
-import 'stage/project_stage.dart';
+import 'package:portfolio/portfolio.dart';
 
 /// The first screen. On wide screens:
 ///

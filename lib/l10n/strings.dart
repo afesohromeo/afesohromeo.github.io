@@ -1,12 +1,4 @@
-import '../content/project.dart';
-import '../content/tools.dart';
-import 'en.dart';
-import 'fr.dart';
-import 'project_text.dart';
-import 'tool_text.dart';
-
-export 'project_text.dart';
-export 'tool_text.dart';
+import 'package:portfolio/portfolio.dart';
 
 /// Every piece of text on the site (doc/01-site-plan.md, D-3).
 ///
@@ -90,4 +82,13 @@ abstract class Strings {
   String get shippedHeading;
   String get builtWithLabel;
   String get sourceLinkLabel;
+
+  // View source (step 4).
+  String get viewSourceLabel;
+
+  /// The caption of each code panel, before the file's path.
+  String get sourcePanelLabel;
+
+  /// Which lines of the file a panel shows, such as "lines 128–145".
+  String sourceLinesLabel(int first, int last);
 }

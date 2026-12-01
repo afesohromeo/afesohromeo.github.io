@@ -1,9 +1,6 @@
 import 'package:jaspr/dom.dart';
 import 'package:jaspr/jaspr.dart';
-
-import '../content/shipped_apps.dart';
-import '../l10n/strings.dart';
-import '../styles/theme.dart';
+import 'package:portfolio/portfolio.dart';
 
 /// "Also shipped to Google Play": a strip of store links
 /// (doc/01-site-plan.md §1). There's no employer history on purpose.

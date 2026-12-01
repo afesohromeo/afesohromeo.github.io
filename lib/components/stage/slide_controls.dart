@@ -1,8 +1,6 @@
 import 'package:jaspr/dom.dart';
 import 'package:jaspr/jaspr.dart';
-
-import '../../l10n/strings.dart';
-import '../../styles/theme.dart';
+import 'package:portfolio/portfolio.dart';
 
 /// The slideshow's pause/play button and one dot per slide.
 ///

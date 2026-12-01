@@ -1,11 +1,6 @@
 import 'package:jaspr/dom.dart';
 import 'package:jaspr/jaspr.dart';
-
-import '../../content/project.dart';
-import '../../l10n/strings.dart';
-import '../../styles/theme.dart';
-import 'device_frame.dart';
-import 'slide_controls.dart';
+import 'package:portfolio/portfolio.dart';
 
 /// One project: problem, what was built, result, its link, and its device.
 class ProjectPanel extends StatelessComponent {

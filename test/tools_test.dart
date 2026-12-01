@@ -3,10 +3,7 @@ library;
 
 import 'package:jaspr/dom.dart';
 import 'package:jaspr_test/server_test.dart';
-import 'package:portfolio/components/copy_command.dart';
-import 'package:portfolio/content/shipped_apps.dart';
-import 'package:portfolio/content/tools.dart';
-import 'package:portfolio/l10n/strings.dart';
+import 'package:portfolio/portfolio.dart';
 import 'package:portfolio/site_document.dart';
 
 // Plan: doc/01-site-plan.md, step 3: tools for developers, the apps shipped
