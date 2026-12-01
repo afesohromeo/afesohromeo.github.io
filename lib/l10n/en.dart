@@ -6,6 +6,8 @@ class EnglishStrings extends Strings {
   @override
   String get languageCode => 'en';
   @override
+  String get locale => 'en_US';
+  @override
   String get homePath => '/';
   @override
   String get languageName => 'English';

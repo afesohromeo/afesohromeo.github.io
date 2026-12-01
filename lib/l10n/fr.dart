@@ -6,6 +6,8 @@ class FrenchStrings extends Strings {
   @override
   String get languageCode => 'fr';
   @override
+  String get locale => 'fr_FR';
+  @override
   String get homePath => '/fr/';
   @override
   String get languageName => 'Français';
