@@ -42,7 +42,9 @@ class Intro extends StatelessComponent {
       margin: .symmetric(horizontal: .auto),
       raw: {
         'grid-template-columns': 'minmax(0, 1fr)',
-        'grid-template-areas': '"text" "contact" "picker" "facts" "device"',
+        // One column: the screenshots come right after the project buttons, so
+        // a phone shows the project before its text.
+        'grid-template-areas': '"text" "contact" "picker" "device" "facts"',
         'row-gap': '28px',
         'column-gap': '56px',
       },
