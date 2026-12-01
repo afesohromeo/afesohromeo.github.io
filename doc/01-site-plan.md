@@ -5,14 +5,14 @@
 
 ## 1. What the site is
 
-One page, in English and French, that shows two things at a glance: Flutter apps that are live, and tools other developers use.
+One page, in English and French, that shows two things at a glance: Flutter apps the developer built, and the open-source tools they publish for Flutter developers.
 
-- **Opening:** the logo, one headline, and contact right there: email, GitHub, LinkedIn, and the CV download (PDF, English only). There's no separate contact page.
-- **The stage:** a row of project buttons. Picking one changes the device beside it (a phone for mobile apps, a browser window for web apps) and three lines: problem, what was built, result. Each device plays a slideshow of 3–4 real screenshots.
+- **Opening:** the logo, the developer's own headline and intro line (D-8), and contact right there: email, GitHub, LinkedIn, and the CV download (PDF, English only). There's no separate contact page.
+- **The stage:** a row of project buttons. Picking one changes the device beside it (a browser window with a phone for Plotwatch, a phone for PlusLocate) and the project's text: problem, what was built, result, highlights and stack, with a link to the live app. Each device plays a slideshow of 4 real screenshots.
 - **Tools for developers:** terminal-style cards for flutter-bloc-skills and flutter_bloc_kit, each with its install command and a copy button.
 - **Also shipped to Google Play:** a small strip of store links (SENNACARE, Aurore ERP, Data Central). There's no employer history.
 - **Footer:** the logo, "Built with Jaspr, in Dart", and a link to this repo.
-- **The signature, "View source":** a switch that shows, under each section, the Dart code that renders it.
+- **The signature, "View source":** a switch in the header that shows, under each section, the real Dart code behind it (D-4).
 
 Left out on purpose: experience pages, a contact page, long text.
 
@@ -47,6 +47,19 @@ Left out on purpose: experience pages, a contact page, long text.
 | 5 | Design pass with the real content: movement, headline, details | The finished look |
 
 Each step: tests first for the interactive parts, then the code, then `dart analyze` and the tests pass before the step is called done.
+
+### Step 5 in detail (approved by the developer on 2026-12-01)
+
+1. **Scope the contact row's styles.** `css('a, button')` nested under `.intro-contact .contact` produced `.intro-contact .contact a, button`: Jaspr adds the parent selector to the first part of a comma list only, so every button on the page got the pill style. A test checks that no section's style rule reaches outside its section.
+2. **Keep "full-stack" whole in the eyebrow** on phones, as the headline already does.
+3. **§1 matches the site** (no claims about who uses the tools).
+4. **On phones, the screenshots come right after the project buttons**, before the project's text.
+5. **On phones, the labels (Problem, Built…) sit above their text**, not beside it.
+6. **Link previews:** Open Graph and Twitter card tags, and a canonical link, on each page.
+7. **Preview images, 1200 × 630, English and French:** logo, name, the developer's headline, the site's address. Drawn from an HTML template in `tool/og/`, rendered by Chrome, so they can be made again.
+8. **Movement:** 0.15 s colour and border fades on hover and focus, none under reduced motion. Nothing animates on scroll.
+
+Not changed: the headline, the intro line, the sections.
 
 ## 4. Quality bar
 
