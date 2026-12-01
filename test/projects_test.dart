@@ -27,6 +27,12 @@ void main() {
       expect(projectById(ProjectId.plotwatch).screens, [Screen.web, Screen.phone]);
       expect(projectById(ProjectId.pluslocate).screens, [Screen.phone]);
     });
+
+    test('then each lists its stack', () {
+      for (final project in projects) {
+        expect(project.stack, isNotEmpty, reason: project.name);
+      }
+    });
   });
 
   group('Given a screenshot path', () {
@@ -54,9 +60,22 @@ void main() {
         for (final project in projects) {
           final text = strings.project(project.id);
 
-          for (final line in [text.kind, text.problem, text.built, text.result, ...text.slideCaptions]) {
+          for (final line in [
+            text.kind,
+            text.problem,
+            text.built,
+            text.result,
+            ...text.highlights,
+            ...text.slideCaptions,
+          ]) {
             expect(line.trim(), isNotEmpty, reason: project.name);
           }
+        }
+      });
+
+      test('then each has 3 or 4 highlights', () {
+        for (final project in projects) {
+          expect(strings.project(project.id).highlights.length, inInclusiveRange(3, 4), reason: project.name);
         }
       });
     });

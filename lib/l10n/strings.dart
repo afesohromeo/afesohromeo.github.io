@@ -60,6 +60,8 @@ abstract class Strings {
   String get problemLabel;
   String get builtLabel;
   String get resultLabel;
+  String get highlightsLabel;
+  String get stackLabel;
   String get liveLinkLabel;
 
   // The slideshow.

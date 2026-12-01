@@ -52,6 +52,10 @@ class FrenchStrings extends Strings {
   @override
   String get resultLabel => 'Résultat';
   @override
+  String get highlightsLabel => 'Points clés';
+  @override
+  String get stackLabel => 'Technologies';
+  @override
   String get liveLinkLabel => "Ouvrir l'application";
   @override
   String get pauseLabel => 'Mettre le diaporama en pause';
@@ -111,6 +115,15 @@ class FrenchStrings extends Strings {
       result:
           'En ligne sur le web. Réalisée pour le hackathon Serverpod, à partir '
           'de spécifications écrites et de tests.',
+      highlights: [
+        "Chaque photo du chantier est prise dans l'application et vérifiée de 8 façons : "
+            'sur le chantier, GPS réel, non modifiée, à temps.',
+        "Chaque étape liste les preuves demandées ; le propriétaire la valide ou demande "
+            'des modifications.',
+        "L'argent est suivi étape par étape : versé, dépensé, avec reçu, et ce qui reste.",
+        'Les membres rejoignent le projet comme propriétaire, co-financeur ou chef de '
+            'chantier, chacun avec ses droits.',
+      ],
       slideCaptions: [
         "Sur le chantier, la photo est prise dans l'application. Sur le web, "
             'le propriétaire suit chaque étape.',
@@ -126,6 +139,14 @@ class FrenchStrings extends Strings {
           "Une application Flutter qui trouve, enregistre et partage n'importe "
           'quel lieu sous forme de Plus Code, en anglais et en français.',
       result: 'Bientôt sur Google Play.',
+      highlights: [
+        'Transforme votre position, un point sur la carte ou un lieu recherché en Plus '
+            'Code, prêt à copier.',
+        'Partage un lieu en lien Google Maps, sur WhatsApp ou en QR code.',
+        'Enregistre des lieux avec un nom, et en partage plusieurs à la fois dans un '
+            'fichier PlusLocate.',
+        'Sauvegarde et restaure vos lieux enregistrés.',
+      ],
       slideCaptions: [
         "Un Plus Code donne une adresse précise à n'importe quel lieu.",
         'Votre position en Plus Code, prête à copier, enregistrer ou partager.',

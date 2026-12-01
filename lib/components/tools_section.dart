@@ -57,7 +57,7 @@ class ToolsSection extends StatelessComponent {
   static List<StyleRule> get styles => [
     css('.tools').styles(
       maxWidth: contentWidth,
-      padding: .symmetric(horizontal: 24.px, vertical: 56.px),
+      padding: .only(top: 24.px, left: 24.px, right: 24.px, bottom: 56.px),
       margin: .symmetric(horizontal: .auto),
     ),
     css('.section-head', [

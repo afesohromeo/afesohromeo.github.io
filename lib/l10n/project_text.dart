@@ -5,15 +5,19 @@ class ProjectText {
     required this.problem,
     required this.built,
     required this.result,
+    required this.highlights,
     required this.slideCaptions,
   });
 
-  /// A short label on the project button, such as 'Android'.
+  /// A short label on the project button, such as 'Mobile app'.
   final String kind;
 
   final String problem;
   final String built;
   final String result;
+
+  /// What it does, in 3 or 4 short points.
+  final List<String> highlights;
 
   /// One per slide, in slide order. Shown under the device as its caption
   /// (`<figcaption>`), which screen readers also read with the screenshots.

@@ -52,6 +52,10 @@ class EnglishStrings extends Strings {
   @override
   String get resultLabel => 'Result';
   @override
+  String get highlightsLabel => 'Highlights';
+  @override
+  String get stackLabel => 'Stack';
+  @override
   String get liveLinkLabel => 'Open the live app';
   @override
   String get pauseLabel => 'Pause the slideshow';
@@ -107,6 +111,12 @@ class EnglishStrings extends Strings {
           'A full-stack Dart app: Flutter, Serverpod 4, PostgreSQL. Each stage '
           'is proven with verified site photos, then approved by the owner.',
       result: 'Live on the web. Built for the Serverpod hackathon from written specs, test-first.',
+      highlights: [
+        'Every site photo is taken in the app and checked 8 ways: on the site, real GPS, unchanged, on time.',
+        'Each stage lists the evidence it needs; the owner approves it or asks for changes.',
+        'Money is tracked stage by stage: released, spent, with a receipt, and what is left.',
+        'Members join as owner, co-funder or site manager, each with their own rights.',
+      ],
       slideCaptions: [
         'On site, the photo is taken in the app. On the web, the owner follows every stage.',
         'Each photo passes 8 checks before the owner approves the stage.',
@@ -119,6 +129,12 @@ class EnglishStrings extends Strings {
       problem: 'Many places in Cameroon have no street address to share.',
       built: 'A Flutter app that finds, saves and shares any location as a Plus Code, in English and French.',
       result: 'Coming soon to Google Play.',
+      highlights: [
+        'Turns your position, a point on the map or a searched place into a Plus Code, ready to copy.',
+        'Shares a place as a Google Maps link, on WhatsApp or as a QR code.',
+        'Saves places with a name, and shares several at once in a PlusLocate file.',
+        'Backs up and restores your saved places.',
+      ],
       slideCaptions: [
         'A Plus Code gives an exact address to any place.',
         'Your position as a Plus Code, ready to copy, save or share.',
