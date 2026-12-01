@@ -37,7 +37,10 @@ abstract class Strings {
   String get eyebrow;
   String get headlineStart;
   String get headlineEnd;
-  String get intro;
+
+  /// The line under the headline, as separate points. They are shown with a
+  /// dot between them, and a line never breaks inside a point.
+  List<String> get introPoints;
 
   // The contact row in the opening.
   String get emailMeLabel;

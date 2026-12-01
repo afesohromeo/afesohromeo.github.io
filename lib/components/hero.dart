@@ -21,7 +21,13 @@ class Hero extends StatelessComponent {
         .text('${strings.headlineStart} '),
         span(classes: 'accent', [.text(strings.headlineEnd)]),
       ]),
-      p(classes: 'lead', [.text(strings.intro)]),
+      p(classes: 'lead', [
+        for (final (index, point) in strings.introPoints.indexed) ...[
+          // The dot is decoration between points; screen readers skip it.
+          if (index > 0) span(classes: 'separator', attributes: {'aria-hidden': 'true'}, [.text(' · ')]),
+          span(classes: 'point', [.text(point)]),
+        ],
+      ]),
       div(classes: 'contact', [
         // An island of its own: the address is put together in the browser (D-5).
         EmailButtons(languageCode: strings.languageCode),
@@ -66,12 +72,12 @@ class Hero extends StatelessComponent {
         raw: {'font-size': 'clamp(40px, 5.4vw, 68px)'},
       ),
       css('h1 .accent').styles(color: accentColor),
-      css('.lead').styles(
-        maxWidth: 560.px,
-        margin: .zero,
-        color: softTextColor,
-        fontSize: 18.px,
-      ),
+      css('.lead', [
+        css('&').styles(margin: .zero, color: softTextColor, fontSize: 18.px),
+        // Phones: one point per line, no dots.
+        css('.point').styles(display: .block),
+        css('.separator').styles(display: .none),
+      ]),
       css('.contact', [
         css('&').styles(display: .flex, flexWrap: .wrap, gap: .all(10.px)),
         css('a, button').styles(
@@ -95,6 +101,12 @@ class Hero extends StatelessComponent {
     ]),
     // Beside the device (see Intro), the column is narrower: a smaller headline
     // keeps the project buttons on the first screen, in both languages.
+    // Wider screens: the points on a line with dots between them, and a line
+    // breaks only between points.
+    css.media(MediaQuery.screen(minWidth: 600.px), [
+      css('.intro-text .lead .point').styles(display: .inline, whiteSpace: .noWrap),
+      css('.intro-text .lead .separator').styles(display: .inline),
+    ]),
     css.media(MediaQuery.screen(minWidth: 1040.px), [
       css('.intro-text h1').styles(raw: {'font-size': 'clamp(40px, 3.6vw, 52px)'}),
     ]),

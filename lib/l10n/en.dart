@@ -23,11 +23,13 @@ class EnglishStrings extends Strings {
   @override
   String get headlineStart => 'I build Flutter apps,';
   @override
-  String get headlineEnd => 'and the tools other developers use to build theirs.';
+  String get headlineEnd => 'and open-source tools for Flutter developers.';
   @override
-  String get intro =>
-      'Mobile apps in production, full-stack Dart with Serverpod, and '
-      'open-source tooling for AI-assisted Flutter development.';
+  List<String> get introPoints => const [
+    'Production mobile apps',
+    'Full-stack Dart with Serverpod',
+    'AI-assisted development tooling',
+  ];
 
   @override
   String get emailMeLabel => 'Email me';
@@ -36,7 +38,7 @@ class EnglishStrings extends Strings {
   @override
   String get emailCopiedLabel => 'Address copied';
   @override
-  String get cvLabel => 'CV (PDF, English)';
+  String get cvLabel => 'CV';
 
   @override
   String get stageHeading => 'Selected work';

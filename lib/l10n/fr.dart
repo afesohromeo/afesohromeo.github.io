@@ -23,12 +23,13 @@ class FrenchStrings extends Strings {
   @override
   String get headlineStart => 'Je crée des applications Flutter,';
   @override
-  String get headlineEnd => "et les outils que d'autres développeurs utilisent pour créer les leurs.";
+  String get headlineEnd => 'et des outils open source pour les développeurs Flutter.';
   @override
-  String get intro =>
-      'Des applications mobiles en production, du Dart full-stack avec '
-      'Serverpod, et des outils open source pour le développement Flutter '
-      'assisté par IA.';
+  List<String> get introPoints => const [
+    'Applications mobiles en production',
+    'Dart full-stack avec Serverpod',
+    'Outils de développement assisté par IA',
+  ];
 
   @override
   String get emailMeLabel => "M'écrire";
@@ -37,7 +38,7 @@ class FrenchStrings extends Strings {
   @override
   String get emailCopiedLabel => 'Adresse copiée';
   @override
-  String get cvLabel => 'CV (PDF, en anglais)';
+  String get cvLabel => 'CV';
 
   @override
   String get stageHeading => 'Projets choisis';
