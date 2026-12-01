@@ -19,7 +19,7 @@ class FrenchStrings extends Strings {
       'Serverpod, et outils open source pour les développeurs Flutter.';
 
   @override
-  String get eyebrow => 'Développeur Flutter · Mobile et Dart full-stack · Yaoundé, UTC+1';
+  String get eyebrow => 'Développeur Flutter · Mobile et Dart full-stack';
   @override
   String get headlineStart => 'Je crée des applications Flutter,';
   @override

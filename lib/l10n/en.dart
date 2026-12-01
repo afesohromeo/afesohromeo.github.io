@@ -19,7 +19,7 @@ class EnglishStrings extends Strings {
       'and open-source tools for Flutter developers.';
 
   @override
-  String get eyebrow => 'Flutter developer · Mobile and full-stack Dart · Yaoundé, UTC+1';
+  String get eyebrow => 'Flutter developer · Mobile and full-stack Dart';
   @override
   String get headlineStart => 'I build Flutter apps,';
   @override
