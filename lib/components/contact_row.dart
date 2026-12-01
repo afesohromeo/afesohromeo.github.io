@@ -42,7 +42,10 @@ class ContactRow extends StatelessComponent {
       ),
       css('.contact', [
         css('&').styles(display: .flex, flexWrap: .wrap, gap: .all(10.px)),
-        css('a, button').styles(
+        // `:is()`, not `a, button`: Jaspr puts the parent selector before the
+        // first part of a comma list only, so `button` alone would reach every
+        // button on the page.
+        css(':is(a, button)').styles(
           display: .inlineFlex,
           minHeight: 48.px,
           padding: .symmetric(horizontal: 18.px),
@@ -55,7 +58,7 @@ class ContactRow extends StatelessComponent {
           fontWeight: .w500,
           textDecoration: TextDecoration(line: .none),
         ),
-        css('a:hover, button:hover').styles(
+        css(':is(a, button):hover').styles(
           border: .all(color: accentColor, width: 1.px),
         ),
       ]),

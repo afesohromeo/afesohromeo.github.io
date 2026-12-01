@@ -25,7 +25,9 @@ class EmailButtons extends StatefulComponent {
   static List<StyleRule> get styles => [
     // The buttons sit in the contact row as if this wrapper weren't there.
     css('.email-buttons').styles(display: .contents),
-    css('.contact .email-me', [
+    // Three classes: more specific than the contact row's pill style
+    // (`.intro-contact .contact :is(a, button)`), which would turn the text white.
+    css('.intro-contact .contact .email-me', [
       css('&').styles(
         border: .all(color: accentColor, width: 1.px),
         cursor: .pointer,
@@ -35,7 +37,7 @@ class EmailButtons extends StatefulComponent {
       ),
       css('&:hover').styles(backgroundColor: const Color('#E3C252')),
     ]),
-    css('.contact .copy-email').styles(cursor: .pointer, backgroundColor: Colors.transparent),
+    css('.intro-contact .contact .copy-email').styles(cursor: .pointer, backgroundColor: Colors.transparent),
   ];
 }
 
