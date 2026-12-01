@@ -1,4 +1,5 @@
 import '../content/project.dart';
+import '../content/tools.dart';
 import 'strings.dart';
 
 class FrenchStrings extends Strings {
@@ -51,6 +52,10 @@ class FrenchStrings extends Strings {
   @override
   String get resultLabel => 'Résultat';
   @override
+  String get highlightsLabel => 'Points clés';
+  @override
+  String get stackLabel => 'Technologies';
+  @override
   String get liveLinkLabel => "Ouvrir l'application";
   @override
   String get pauseLabel => 'Mettre le diaporama en pause';
@@ -65,6 +70,40 @@ class FrenchStrings extends Strings {
   };
 
   @override
+  String get toolsHeading => 'Outils pour développeurs';
+  @override
+  String get toolsIntro => 'Des projets que je publie et maintiens sur GitHub, prêts à installer.';
+  @override
+  String get copyCommandLabel => 'Copier';
+  @override
+  String get commandCopiedLabel => 'Copié';
+
+  @override
+  ToolText tool(ToolId id) => switch (id) {
+    ToolId.flutterBlocSkills => const ToolText(
+      summary:
+          "Des skills d'agent pour les applications Flutter construites avec flutter_bloc : "
+          "workflow de fonctionnalité, gestion des erreurs d'API, backend Serverpod 4 et "
+          'revue de code.',
+      facts: '4 skills · chacune testée avant et après · licence MIT',
+    ),
+    ToolId.flutterBlocKit => const ToolText(
+      summary:
+          'Un modèle de départ pour les applications Flutter : architecture en couches, '
+          "flutter_bloc et Freezed, Dio ou Serverpod, et des standards d'ingénierie écrits "
+          'pour les développeurs et les agents IA.',
+      facts: '134 tests · 51 règles · modèle GitHub · licence MIT',
+    ),
+  };
+
+  @override
+  String get shippedHeading => 'Aussi publiées sur Google Play';
+  @override
+  String get builtWithLabel => 'Construit avec Jaspr, en Dart.';
+  @override
+  String get sourceLinkLabel => 'Code source sur GitHub';
+
+  @override
   ProjectText project(ProjectId id) => switch (id) {
     ProjectId.plotwatch => const ProjectText(
       kind: 'Dart full-stack',
@@ -76,6 +115,15 @@ class FrenchStrings extends Strings {
       result:
           'En ligne sur le web. Réalisée pour le hackathon Serverpod, à partir '
           'de spécifications écrites et de tests.',
+      highlights: [
+        "Chaque photo du chantier est prise dans l'application et vérifiée de 8 façons : "
+            'sur le chantier, GPS réel, non modifiée, à temps.',
+        "Chaque étape liste les preuves demandées ; le propriétaire la valide ou demande "
+            'des modifications.',
+        "L'argent est suivi étape par étape : versé, dépensé, avec reçu, et ce qui reste.",
+        'Les membres rejoignent le projet comme propriétaire, co-financeur ou chef de '
+            'chantier, chacun avec ses droits.',
+      ],
       slideCaptions: [
         "Sur le chantier, la photo est prise dans l'application. Sur le web, "
             'le propriétaire suit chaque étape.',
@@ -86,11 +134,19 @@ class FrenchStrings extends Strings {
     ),
     ProjectId.pluslocate => const ProjectText(
       kind: 'Application mobile',
-      problem: "Beaucoup de lieux au Cameroun n'ont pas d'adresse à partager.",
+      problem: "Beaucoup de lieux n'ont pas d'adresse précise à partager.",
       built:
           "Une application Flutter qui trouve, enregistre et partage n'importe "
           'quel lieu sous forme de Plus Code, en anglais et en français.',
       result: 'Bientôt sur Google Play.',
+      highlights: [
+        'Transforme votre position, un point sur la carte ou un lieu recherché en Plus '
+            'Code, prêt à copier.',
+        'Partage un lieu en lien Google Maps, sur WhatsApp ou en QR code.',
+        'Enregistre des lieux avec un nom, et en partage plusieurs à la fois dans un '
+            'fichier PlusLocate.',
+        'Sauvegarde et restaure vos lieux enregistrés.',
+      ],
       slideCaptions: [
         "Un Plus Code donne une adresse précise à n'importe quel lieu.",
         'Votre position en Plus Code, prête à copier, enregistrer ou partager.',

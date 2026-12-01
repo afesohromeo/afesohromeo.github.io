@@ -43,7 +43,7 @@ class Intro extends StatelessComponent {
     css('.intro').styles(
       display: .grid,
       maxWidth: contentWidth,
-      padding: .only(top: 56.px, left: 24.px, right: 24.px, bottom: 48.px),
+      padding: .only(top: 56.px, left: 24.px, right: 24.px, bottom: 16.px),
       margin: .symmetric(horizontal: .auto),
       raw: {
         'grid-template-columns': 'minmax(0, 1fr)',

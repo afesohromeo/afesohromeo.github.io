@@ -8,6 +8,8 @@ import 'package:jaspr/client.dart';
 
 import 'package:portfolio/components/stage/project_stage.dart'
     deferred as _project_stage;
+import 'package:portfolio/components/copy_command.dart'
+    deferred as _copy_command;
 import 'package:portfolio/components/email_buttons.dart'
     deferred as _email_buttons;
 
@@ -29,6 +31,13 @@ import 'package:portfolio/components/email_buttons.dart'
 /// ```
 ClientOptions get defaultClientOptions => ClientOptions(
   clients: {
+    'copy_command': ClientLoader(
+      (p) => _copy_command.CopyCommand(
+        command: p['command'] as String,
+        languageCode: p['languageCode'] as String,
+      ),
+      loader: _copy_command.loadLibrary,
+    ),
     'email_buttons': ClientLoader(
       (p) => _email_buttons.EmailButtons(
         languageCode: p['languageCode'] as String,

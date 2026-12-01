@@ -26,9 +26,8 @@ class DeviceFrame extends StatelessComponent {
   final int slide;
 
   /// Whether the first slide's images load with the page. The others are
-  /// `loading="lazy"`: the browser fetches them when they are near the screen.
-  /// (A hidden project is still laid out, invisibly, so its first images may
-  /// load early too.)
+  /// `loading="lazy"`: the browser fetches them when they are near the screen,
+  /// and a hidden project's only once it is shown.
   final bool eager;
 
   @override

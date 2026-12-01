@@ -50,6 +50,18 @@ class ProjectPanel extends StatelessComponent {
             dd([.text(text.built)]),
             dt([.text(strings.resultLabel)]),
             dd([.text(text.result)]),
+            dt([.text(strings.highlightsLabel)]),
+            dd([
+              ul(classes: 'highlights', [
+                for (final highlight in text.highlights) li([.text(highlight)]),
+              ]),
+            ]),
+            dt([.text(strings.stackLabel)]),
+            dd([
+              ul(classes: 'stack', [
+                for (final technology in project.stack) li([.text(technology)]),
+              ]),
+            ]),
           ]),
           if (liveUrl != null)
             a(
@@ -77,15 +89,11 @@ class ProjectPanel extends StatelessComponent {
   @css
   static List<StyleRule> get styles => [
     // Like the stage, the panel draws no box: its text goes to the Intro grid's
-    // "facts" area and its device to the "device" area.
-    //
-    // A hidden panel keeps its place, invisible, instead of being removed: every
-    // project's parts share the same grid cells, so each cell is as tall as its
-    // tallest content and the section never changes height when switching.
-    // (The browser's own rule for [hidden] is display: none; this replaces it.)
+    // "facts" area and its device to the "device" area. A hidden panel is not
+    // displayed at all, so the section is only as tall as what is shown.
     css('.project-panel', [
-      css('&, &[hidden]').styles(display: .contents),
-      css('&[hidden] > *').styles(visibility: .hidden),
+      css('&').styles(display: .contents),
+      css('&[hidden]').styles(display: .none),
     ]),
     css('.project-text', [
       css('&').styles(
@@ -108,6 +116,48 @@ class ProjectPanel extends StatelessComponent {
         fontSize: 12.px,
       ),
       css('dd').styles(margin: .zero, color: const Color('#DDE1E6')),
+      // Highlights: a list with small gold markers.
+      css('.highlights', [
+        css('&').styles(
+          display: .flex,
+          padding: .zero,
+          margin: .zero,
+          flexDirection: .column,
+          gap: .all(8.px),
+          listStyle: .none,
+        ),
+        css('li').styles(
+          position: .relative(),
+          padding: .only(left: 18.px),
+        ),
+        css('li::before').styles(
+          content: '',
+          position: .absolute(left: .zero, top: 0.62.em),
+          width: 6.px,
+          height: 6.px,
+          radius: .circular(999.px),
+          backgroundColor: accentColor,
+        ),
+      ]),
+      // Stack: small tags.
+      css('.stack', [
+        css('&').styles(
+          display: .flex,
+          padding: .zero,
+          margin: .zero,
+          flexWrap: .wrap,
+          gap: .all(8.px),
+          listStyle: .none,
+        ),
+        css('li').styles(
+          padding: .symmetric(horizontal: 10.px, vertical: 4.px),
+          border: .all(color: strongLineColor, width: 1.px),
+          radius: .circular(6.px),
+          color: softTextColor,
+          fontFamily: monoFont,
+          fontSize: 12.px,
+        ),
+      ]),
       css('.live-link', [
         css('&').styles(
           display: .inlineFlex,

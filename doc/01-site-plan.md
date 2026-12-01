@@ -33,6 +33,7 @@ Left out on purpose: experience pages, a contact page, long text.
 | D-11 | **Plotwatch is shown as a browser window with a phone over its corner**; each slide is one moment seen from both sides (the worker's phone, the owner's browser) | Plotwatch is used on both: photos are taken on the phone, stages are approved on the web. One picture tells that story. Chosen by the developer on 2026-11-25. |
 | D-12 | **State is local (`StatefulComponent` + `setState`); content is const Dart models; no BLoC, no repositories** | The only state is what the visitor picked (project, slide). Nothing is loaded or saved. If the site ever needs remote data, fetch it at build time first, and add the app layers (model, repository, BLoC) only then. |
 | D-13 | **Project text lives in `Strings` (D-3); everything else about a project (name, layout, slides, link) in `lib/content/projects.dart`.** Screenshot paths follow one naming rule | One place per kind of change: wording in `l10n/`, projects in `content/`. The naming rule lets a test check that every screenshot exists in both languages. |
+| D-14 | **Tool cards show only facts a visitor can check in the tool's repository** (latest release, licence, counts from the README); versions are written in `lib/content/tools.dart` | The site must not claim what it can't show, such as how many people use a tool. Fetching versions at build time (D-12) can come later; for now, update `tools.dart` with each release. |
 
 ## 3. Steps
 

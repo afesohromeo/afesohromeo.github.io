@@ -36,6 +36,7 @@ class Project {
     required this.name,
     required this.layout,
     required this.slides,
+    required this.stack,
     this.liveUrl,
   });
 
@@ -46,6 +47,10 @@ class Project {
 
   final Layout layout;
   final List<Slide> slides;
+
+  /// The technologies it is built with, as on the CV. Names are the same in
+  /// every language.
+  final List<String> stack;
 
   /// Where visitors can try it, when it's public.
   final String? liveUrl;

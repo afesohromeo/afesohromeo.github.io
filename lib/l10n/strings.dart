@@ -1,9 +1,12 @@
 import '../content/project.dart';
+import '../content/tools.dart';
 import 'en.dart';
 import 'fr.dart';
 import 'project_text.dart';
+import 'tool_text.dart';
 
 export 'project_text.dart';
+export 'tool_text.dart';
 
 /// Every piece of text on the site (doc/01-site-plan.md, D-3).
 ///
@@ -57,6 +60,8 @@ abstract class Strings {
   String get problemLabel;
   String get builtLabel;
   String get resultLabel;
+  String get highlightsLabel;
+  String get stackLabel;
   String get liveLinkLabel;
 
   // The slideshow.
@@ -71,4 +76,18 @@ abstract class Strings {
 
   /// The words about each project on the stage (D-13).
   ProjectText project(ProjectId id);
+
+  // Tools for developers (step 3).
+  String get toolsHeading;
+  String get toolsIntro;
+  String get copyCommandLabel;
+  String get commandCopiedLabel;
+
+  /// The words about each tool. Its facts must be checkable in its repository.
+  ToolText tool(ToolId id);
+
+  // The Google Play strip and the footer (step 3).
+  String get shippedHeading;
+  String get builtWithLabel;
+  String get sourceLinkLabel;
 }

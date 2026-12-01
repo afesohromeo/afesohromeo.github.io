@@ -1,4 +1,5 @@
 import '../content/project.dart';
+import '../content/tools.dart';
 import 'strings.dart';
 
 class EnglishStrings extends Strings {
@@ -51,6 +52,10 @@ class EnglishStrings extends Strings {
   @override
   String get resultLabel => 'Result';
   @override
+  String get highlightsLabel => 'Highlights';
+  @override
+  String get stackLabel => 'Stack';
+  @override
   String get liveLinkLabel => 'Open the live app';
   @override
   String get pauseLabel => 'Pause the slideshow';
@@ -65,6 +70,39 @@ class EnglishStrings extends Strings {
   };
 
   @override
+  String get toolsHeading => 'Tools for developers';
+  @override
+  String get toolsIntro => 'Projects I publish and maintain on GitHub, ready to install.';
+  @override
+  String get copyCommandLabel => 'Copy';
+  @override
+  String get commandCopiedLabel => 'Copied';
+
+  @override
+  ToolText tool(ToolId id) => switch (id) {
+    ToolId.flutterBlocSkills => const ToolText(
+      summary:
+          'Agent skills for Flutter apps built with flutter_bloc: a feature workflow, '
+          'API error handling, a Serverpod 4 backend, and code review.',
+      facts: '4 skills · each tested before and after · MIT licence',
+    ),
+    ToolId.flutterBlocKit => const ToolText(
+      summary:
+          'A starter template for Flutter apps: layered architecture, flutter_bloc and '
+          'Freezed, Dio or Serverpod, and written engineering standards for developers '
+          'and AI agents.',
+      facts: '134 tests · 51 rules · GitHub template · MIT licence',
+    ),
+  };
+
+  @override
+  String get shippedHeading => 'Also shipped to Google Play';
+  @override
+  String get builtWithLabel => 'Built with Jaspr, in Dart.';
+  @override
+  String get sourceLinkLabel => 'Source on GitHub';
+
+  @override
   ProjectText project(ProjectId id) => switch (id) {
     ProjectId.plotwatch => const ProjectText(
       kind: 'Full-stack Dart',
@@ -73,6 +111,12 @@ class EnglishStrings extends Strings {
           'A full-stack Dart app: Flutter, Serverpod 4, PostgreSQL. Each stage '
           'is proven with verified site photos, then approved by the owner.',
       result: 'Live on the web. Built for the Serverpod hackathon from written specs, test-first.',
+      highlights: [
+        'Every site photo is taken in the app and checked 8 ways: on the site, real GPS, unchanged, on time.',
+        'Each stage lists the evidence it needs; the owner approves it or asks for changes.',
+        'Money is tracked stage by stage: released, spent, with a receipt, and what is left.',
+        'Members join as owner, co-funder or site manager, each with their own rights.',
+      ],
       slideCaptions: [
         'On site, the photo is taken in the app. On the web, the owner follows every stage.',
         'Each photo passes 8 checks before the owner approves the stage.',
@@ -82,9 +126,15 @@ class EnglishStrings extends Strings {
     ),
     ProjectId.pluslocate => const ProjectText(
       kind: 'Mobile app',
-      problem: 'Many places in Cameroon have no street address to share.',
+      problem: 'Many places have no precise street address to share.',
       built: 'A Flutter app that finds, saves and shares any location as a Plus Code, in English and French.',
       result: 'Coming soon to Google Play.',
+      highlights: [
+        'Turns your position, a point on the map or a searched place into a Plus Code, ready to copy.',
+        'Shares a place as a Google Maps link, on WhatsApp or as a QR code.',
+        'Saves places with a name, and shares several at once in a PlusLocate file.',
+        'Backs up and restores your saved places.',
+      ],
       slideCaptions: [
         'A Plus Code gives an exact address to any place.',
         'Your position as a Plus Code, ready to copy, save or share.',

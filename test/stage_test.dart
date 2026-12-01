@@ -95,6 +95,18 @@ void main() {
         expect(dots.map((dot) => dot.attributes['aria-current']), ['true', null, null, null]);
       });
 
+      testServer('then each project lists its highlights and its stack', (tester) async {
+        final doc = (await get(tester)).document!;
+
+        for (final project in projects) {
+          final panel = doc.getElementById('project-${project.id.name}')!;
+          final highlights = panel.querySelectorAll('.highlights li').map((item) => item.text.trim());
+          expect(highlights, strings.project(project.id).highlights, reason: project.name);
+          final stack = panel.querySelectorAll('.stack li').map((item) => item.text.trim());
+          expect(stack, project.stack, reason: project.name);
+        }
+      });
+
       testServer('then Plotwatch links to the live app, opening in a new tab', (tester) async {
         final doc = (await get(tester)).document!;
 
