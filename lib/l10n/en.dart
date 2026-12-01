@@ -91,7 +91,7 @@ class EnglishStrings extends Strings {
           'A starter template for Flutter apps: layered architecture, flutter_bloc and '
           'Freezed, Dio or Serverpod, and written engineering standards for developers '
           'and AI agents.',
-      facts: '134 tests · 51 rules · GitHub template',
+      facts: '134 tests · 51 rules · GitHub template · MIT licence',
     ),
   };
 

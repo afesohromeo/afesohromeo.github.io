@@ -92,7 +92,7 @@ class FrenchStrings extends Strings {
           'Un modèle de départ pour les applications Flutter : architecture en couches, '
           "flutter_bloc et Freezed, Dio ou Serverpod, et des standards d'ingénierie écrits "
           'pour les développeurs et les agents IA.',
-      facts: '134 tests · 51 règles · modèle GitHub',
+      facts: '134 tests · 51 règles · modèle GitHub · licence MIT',
     ),
   };
 
