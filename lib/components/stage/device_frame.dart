@@ -185,5 +185,10 @@ class DeviceFrame extends StatelessComponent {
       css('.device-browserAndPhone').styles(width: 560.px),
       css('.device-phone').styles(width: 300.px),
     ]),
+    // On wide screens (1440px and more), the device grows with the page.
+    css.media(MediaQuery.screen(minWidth: 1440.px), [
+      css('.device-browserAndPhone').styles(width: 680.px),
+      css('.device-phone').styles(width: 340.px),
+    ]),
   ];
 }

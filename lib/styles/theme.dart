@@ -15,7 +15,8 @@ const headingFont = FontFamily.list([FontFamily('Space Grotesk'), FontFamilies.s
 const bodyFont = FontFamily.list([FontFamily('Inter'), FontFamilies.systemUi, FontFamilies.sansSerif]);
 const monoFont = FontFamily.list([FontFamily('JetBrains Mono'), FontFamilies.monospace]);
 
-const contentWidth = Unit.pixels(1200);
+/// The widest the page content gets. Wider screens get equal margins.
+const contentWidth = Unit.pixels(1440);
 
 /// The fonts, loaded by the document's `<head>`.
 const fontsUrl =
