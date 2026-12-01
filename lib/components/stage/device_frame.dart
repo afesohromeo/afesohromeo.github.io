@@ -25,8 +25,10 @@ class DeviceFrame extends StatelessComponent {
   /// only the current one is visible.
   final int slide;
 
-  /// Whether the first slide's images load with the page. The other slides,
-  /// and every slide of a hidden project, load later (`loading="lazy"`).
+  /// Whether the first slide's images load with the page. The others are
+  /// `loading="lazy"`: the browser fetches them when they are near the screen.
+  /// (A hidden project is still laid out, invisibly, so its first images may
+  /// load early too.)
   final bool eager;
 
   @override
@@ -124,7 +126,7 @@ class DeviceFrame extends StatelessComponent {
     ),
     css('.phone img').styles(aspectRatio: AspectRatio(540, 1140)),
     css('.device-phone .phone').styles(
-      maxWidth: 300.px,
+      maxWidth: 280.px,
       margin: .symmetric(horizontal: .auto),
     ),
 
@@ -178,17 +180,5 @@ class DeviceFrame extends StatelessComponent {
       border: .all(color: const Color('#05070A'), width: 5.px),
       radius: .circular(20.px),
     ),
-
-    // Beside the text (wide screens), the device column takes the device's
-    // own width: 560px for a browser and phone, 300px for a phone alone.
-    css.media(MediaQuery.screen(minWidth: 1040.px), [
-      css('.device-browserAndPhone').styles(width: 560.px),
-      css('.device-phone').styles(width: 300.px),
-    ]),
-    // On wide screens (1440px and more), the device grows with the page.
-    css.media(MediaQuery.screen(minWidth: 1440.px), [
-      css('.device-browserAndPhone').styles(width: 680.px),
-      css('.device-phone').styles(width: 340.px),
-    ]),
   ];
 }

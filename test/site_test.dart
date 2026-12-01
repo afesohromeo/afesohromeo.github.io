@@ -79,6 +79,15 @@ void main() {
         expect(github.attributes['rel'], 'noopener');
       });
 
+      testServer('then no headline word breaks at its hyphen', (tester) async {
+        final response = await _get(tester, path);
+
+        final h1 = response.document!.querySelector('h1')!;
+        final whole = h1.querySelectorAll('.nowrap').map((span) => span.text.trim()).toList();
+        final hyphenated = '${strings.headlineStart} ${strings.headlineEnd}'.split(' ').where((w) => w.contains('-'));
+        expect(whole, containsAll(hyphenated));
+      });
+
       testServer('then the intro line shows its points as separate, unbroken pieces', (tester) async {
         final response = await _get(tester, path);
 
@@ -87,11 +96,17 @@ void main() {
         expect(strings.introPoints, hasLength(3));
       });
 
-      testServer('then the opening and the stage share one section', (tester) async {
+      testServer('then the headline, the contact row and the stage share one section, as separate parts', (
+        tester,
+      ) async {
         final response = await _get(tester, path);
 
         final intro = response.document!.querySelector('main > section.intro')!;
         expect(intro.querySelector('h1'), isNotNull);
+        // The headline block stands alone: the contact row is a separate part.
+        final headline = intro.querySelector('.intro-text')!;
+        expect(headline.querySelector('.contact'), isNull);
+        expect(intro.querySelector('.intro-contact .contact'), isNotNull);
         expect(intro.querySelector('.stage .project-button'), isNotNull);
         expect(intro.querySelector('#stage-heading')!.text.trim(), strings.stageHeading);
       });

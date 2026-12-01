@@ -58,7 +58,7 @@ class SiteHeader extends StatelessComponent {
         gap: .all(12.px),
         color: textColor,
         fontFamily: headingFont,
-        fontSize: 18.px,
+        fontSize: 21.px,
         fontWeight: .w700,
         textDecoration: TextDecoration(line: .none),
       ),

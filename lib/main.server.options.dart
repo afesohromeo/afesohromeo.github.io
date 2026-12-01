@@ -14,6 +14,7 @@ import 'package:portfolio/components/stage/project_stage.dart'
     as _project_stage;
 import 'package:portfolio/components/stage/slide_controls.dart'
     as _slide_controls;
+import 'package:portfolio/components/contact_row.dart' as _contact_row;
 import 'package:portfolio/components/email_buttons.dart' as _email_buttons;
 import 'package:portfolio/components/hero.dart' as _hero;
 import 'package:portfolio/components/intro.dart' as _intro;
@@ -50,6 +51,7 @@ ServerOptions get defaultServerOptions => ServerOptions(
   },
   styles: () => [
     ..._theme.globalStyles,
+    ..._contact_row.ContactRow.styles,
     ..._email_buttons.EmailButtons.styles,
     ..._hero.Hero.styles,
     ..._intro.Intro.styles,

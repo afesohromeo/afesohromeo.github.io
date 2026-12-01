@@ -77,11 +77,15 @@ class ProjectPanel extends StatelessComponent {
   @css
   static List<StyleRule> get styles => [
     // Like the stage, the panel draws no box: its text goes to the Intro grid's
-    // "facts" area and its device to the "device" area. A hidden panel's parts
-    // are not displayed at all.
+    // "facts" area and its device to the "device" area.
+    //
+    // A hidden panel keeps its place, invisible, instead of being removed: every
+    // project's parts share the same grid cells, so each cell is as tall as its
+    // tallest content and the section never changes height when switching.
+    // (The browser's own rule for [hidden] is display: none; this replaces it.)
     css('.project-panel', [
-      css('&').styles(display: .contents),
-      css('&[hidden]').styles(display: .none),
+      css('&, &[hidden]').styles(display: .contents),
+      css('&[hidden] > *').styles(visibility: .hidden),
     ]),
     css('.project-text', [
       css('&').styles(
@@ -116,6 +120,6 @@ class ProjectPanel extends StatelessComponent {
         css('&:hover').styles(textDecoration: TextDecoration(line: .underline)),
       ]),
     ]),
-    css('.project-device').styles(alignSelf: .center, raw: {'grid-area': 'device'}),
+    css('.project-device').styles(alignSelf: .start, raw: {'grid-area': 'device'}),
   ];
 }
