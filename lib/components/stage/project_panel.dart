@@ -77,15 +77,20 @@ class ProjectPanel extends StatelessComponent {
   @css
   static List<StyleRule> get styles => [
     // Like the stage, the panel draws no box: its text goes to the Intro grid's
-    // "facts" area and its device to the "device" area.
-    //
-    // A hidden panel keeps its place, invisible, instead of being removed: every
-    // project's parts share the same grid cells, so each cell is as tall as its
-    // tallest content and the section never changes height when switching.
-    // (The browser's own rule for [hidden] is display: none; this replaces it.)
+    // "facts" area and its device to the "device" area. On narrow screens a
+    // hidden panel is simply not displayed.
     css('.project-panel', [
-      css('&, &[hidden]').styles(display: .contents),
-      css('&[hidden] > *').styles(visibility: .hidden),
+      css('&').styles(display: .contents),
+      css('&[hidden]').styles(display: .none),
+    ]),
+    // Beside the text (wide screens), a hidden panel keeps its place, invisible:
+    // every project's parts share the same grid cells, so each cell is as tall
+    // as its tallest content and the section never changes height when
+    // switching. On narrow screens that would leave a tall empty gap under the
+    // shorter device, so it applies only here.
+    css.media(MediaQuery.screen(minWidth: 1040.px), [
+      css('.project-panel[hidden]').styles(display: .contents),
+      css('.project-panel[hidden] > *').styles(visibility: .hidden),
     ]),
     css('.project-text', [
       css('&').styles(

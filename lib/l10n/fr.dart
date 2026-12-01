@@ -1,4 +1,5 @@
 import '../content/project.dart';
+import '../content/tools.dart';
 import 'strings.dart';
 
 class FrenchStrings extends Strings {
@@ -63,6 +64,40 @@ class FrenchStrings extends Strings {
     Screen.web => '$projectName sur le web',
     Screen.phone => '$projectName sur un téléphone',
   };
+
+  @override
+  String get toolsHeading => 'Outils pour développeurs';
+  @override
+  String get toolsIntro => 'Des projets que je publie et maintiens sur GitHub, prêts à installer.';
+  @override
+  String get copyCommandLabel => 'Copier';
+  @override
+  String get commandCopiedLabel => 'Copié';
+
+  @override
+  ToolText tool(ToolId id) => switch (id) {
+    ToolId.flutterBlocSkills => const ToolText(
+      summary:
+          "Des skills d'agent pour les applications Flutter construites avec flutter_bloc : "
+          "workflow de fonctionnalité, gestion des erreurs d'API, backend Serverpod 4 et "
+          'revue de code.',
+      facts: '4 skills · chacune testée avant et après · licence MIT',
+    ),
+    ToolId.flutterBlocKit => const ToolText(
+      summary:
+          'Un modèle de départ pour les applications Flutter : architecture en couches, '
+          "flutter_bloc et Freezed, Dio ou Serverpod, et des standards d'ingénierie écrits "
+          'pour les développeurs et les agents IA.',
+      facts: '134 tests · 51 règles · modèle GitHub',
+    ),
+  };
+
+  @override
+  String get shippedHeading => 'Aussi publiées sur Google Play';
+  @override
+  String get builtWithLabel => 'Construit avec Jaspr, en Dart.';
+  @override
+  String get sourceLinkLabel => 'Code source sur GitHub';
 
   @override
   ProjectText project(ProjectId id) => switch (id) {

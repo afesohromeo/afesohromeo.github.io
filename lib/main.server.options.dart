@@ -15,10 +15,14 @@ import 'package:portfolio/components/stage/project_stage.dart'
 import 'package:portfolio/components/stage/slide_controls.dart'
     as _slide_controls;
 import 'package:portfolio/components/contact_row.dart' as _contact_row;
+import 'package:portfolio/components/copy_command.dart' as _copy_command;
 import 'package:portfolio/components/email_buttons.dart' as _email_buttons;
 import 'package:portfolio/components/hero.dart' as _hero;
 import 'package:portfolio/components/intro.dart' as _intro;
+import 'package:portfolio/components/shipped_strip.dart' as _shipped_strip;
+import 'package:portfolio/components/site_footer.dart' as _site_footer;
 import 'package:portfolio/components/site_header.dart' as _site_header;
+import 'package:portfolio/components/tools_section.dart' as _tools_section;
 import 'package:portfolio/styles/theme.dart' as _theme;
 
 /// Default [ServerOptions] for use with your Jaspr project.
@@ -40,6 +44,10 @@ import 'package:portfolio/styles/theme.dart' as _theme;
 ServerOptions get defaultServerOptions => ServerOptions(
   clientId: 'main.client.dart.js',
   clients: {
+    _copy_command.CopyCommand: ClientTarget<_copy_command.CopyCommand>(
+      'copy_command',
+      params: __copy_commandCopyCommand,
+    ),
     _email_buttons.EmailButtons: ClientTarget<_email_buttons.EmailButtons>(
       'email_buttons',
       params: __email_buttonsEmailButtons,
@@ -52,10 +60,14 @@ ServerOptions get defaultServerOptions => ServerOptions(
   styles: () => [
     ..._theme.globalStyles,
     ..._contact_row.ContactRow.styles,
+    ..._copy_command.CopyCommand.styles,
     ..._email_buttons.EmailButtons.styles,
     ..._hero.Hero.styles,
     ..._intro.Intro.styles,
+    ..._shipped_strip.ShippedStrip.styles,
+    ..._site_footer.SiteFooter.styles,
     ..._site_header.SiteHeader.styles,
+    ..._tools_section.ToolsSection.styles,
     ..._device_frame.DeviceFrame.styles,
     ..._project_buttons.ProjectButtons.styles,
     ..._project_panel.ProjectPanel.styles,
@@ -64,6 +76,10 @@ ServerOptions get defaultServerOptions => ServerOptions(
   ],
 );
 
+Map<String, Object?> __copy_commandCopyCommand(_copy_command.CopyCommand c) => {
+  'command': c.command,
+  'languageCode': c.languageCode,
+};
 Map<String, Object?> __email_buttonsEmailButtons(
   _email_buttons.EmailButtons c,
 ) => {'languageCode': c.languageCode};

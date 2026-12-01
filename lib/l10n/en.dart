@@ -1,4 +1,5 @@
 import '../content/project.dart';
+import '../content/tools.dart';
 import 'strings.dart';
 
 class EnglishStrings extends Strings {
@@ -63,6 +64,39 @@ class EnglishStrings extends Strings {
     Screen.web => '$projectName on the web',
     Screen.phone => '$projectName on a phone',
   };
+
+  @override
+  String get toolsHeading => 'Tools for developers';
+  @override
+  String get toolsIntro => 'Projects I publish and maintain on GitHub, ready to install.';
+  @override
+  String get copyCommandLabel => 'Copy';
+  @override
+  String get commandCopiedLabel => 'Copied';
+
+  @override
+  ToolText tool(ToolId id) => switch (id) {
+    ToolId.flutterBlocSkills => const ToolText(
+      summary:
+          'Agent skills for Flutter apps built with flutter_bloc: a feature workflow, '
+          'API error handling, a Serverpod 4 backend, and code review.',
+      facts: '4 skills · each tested before and after · MIT licence',
+    ),
+    ToolId.flutterBlocKit => const ToolText(
+      summary:
+          'A starter template for Flutter apps: layered architecture, flutter_bloc and '
+          'Freezed, Dio or Serverpod, and written engineering standards for developers '
+          'and AI agents.',
+      facts: '134 tests · 51 rules · GitHub template',
+    ),
+  };
+
+  @override
+  String get shippedHeading => 'Also shipped to Google Play';
+  @override
+  String get builtWithLabel => 'Built with Jaspr, in Dart.';
+  @override
+  String get sourceLinkLabel => 'Source on GitHub';
 
   @override
   ProjectText project(ProjectId id) => switch (id) {

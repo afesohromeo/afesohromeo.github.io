@@ -2,7 +2,10 @@ import 'package:jaspr/dom.dart';
 import 'package:jaspr/jaspr.dart';
 
 import '../components/intro.dart';
+import '../components/shipped_strip.dart';
+import '../components/site_footer.dart';
 import '../components/site_header.dart';
+import '../components/tools_section.dart';
 import '../l10n/strings.dart';
 import '../site.dart';
 
@@ -30,7 +33,12 @@ class HomePage extends StatelessComponent {
         ],
       ),
       SiteHeader(strings: strings),
-      main_([Intro(strings: strings)]),
+      main_([
+        Intro(strings: strings),
+        ToolsSection(strings: strings),
+        ShippedStrip(strings: strings),
+      ]),
+      SiteFooter(strings: strings),
     ]);
   }
 }
