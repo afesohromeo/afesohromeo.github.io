@@ -20,6 +20,9 @@ abstract class Strings {
   /// The `lang` code of the page.
   String get languageCode;
 
+  /// The language and region, as link previews (Open Graph) name them.
+  String get locale;
+
   /// Where this language's page lives (D-2).
   String get homePath;
 

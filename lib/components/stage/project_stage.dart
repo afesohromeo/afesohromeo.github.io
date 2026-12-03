@@ -33,17 +33,9 @@ class ProjectStage extends StatefulComponent {
         gap: .all(16.px),
         raw: {'grid-area': 'picker'},
       ),
-      // "Selected work": a small label, as in the mockup, but still a heading
-      // for screen readers.
-      css('h2').styles(
-        margin: .zero,
-        color: mutedColor,
-        fontFamily: monoFont,
-        fontSize: 12.px,
-        fontWeight: .w400,
-        textTransform: .upperCase,
-        letterSpacing: 0.12.em,
-      ),
+      // "Apps I built": a section title, like "Tools for developers", with a
+      // little more room above the buttons than the column's gap.
+      css('h2').combine(sectionTitleStyles).styles(margin: .only(bottom: 8.px)),
     ]),
   ];
 }

@@ -98,19 +98,19 @@ class ProjectPanel extends StatelessComponent {
         gap: .all(16.px),
         raw: {'grid-area': 'facts'},
       ),
+      // Phones: each label above its text, so the text keeps the full width.
       css('dl').styles(
         display: .grid,
         maxWidth: 600.px,
         margin: .zero,
-        raw: {'grid-template-columns': '96px minmax(0, 1fr)', 'column-gap': '16px', 'row-gap': '12px'},
+        raw: {'grid-template-columns': 'minmax(0, 1fr)', 'row-gap': '4px'},
       ),
-      css('dt').styles(
-        padding: .only(top: 3.px),
-        color: mutedColor,
-        fontFamily: monoFont,
-        fontSize: 12.px,
+      css('dt').styles(color: mutedColor, fontFamily: monoFont, fontSize: 12.px),
+      css('dd').styles(
+        // All four sides: browsers indent a <dd> by 40px unless told not to.
+        margin: .only(top: .zero, right: .zero, bottom: 12.px, left: .zero),
+        color: const Color('#DDE1E6'),
       ),
-      css('dd').styles(margin: .zero, color: const Color('#DDE1E6')),
       // Highlights: a list with small gold markers.
       css('.highlights', [
         css('&').styles(
@@ -166,5 +166,13 @@ class ProjectPanel extends StatelessComponent {
       ]),
     ]),
     css('.project-device').styles(alignSelf: .start, raw: {'grid-area': 'device'}),
+    // Wider screens: the labels in a column beside their text.
+    css.media(MediaQuery.screen(minWidth: 600.px), [
+      css('.project-text dl').styles(
+        raw: {'grid-template-columns': '96px minmax(0, 1fr)', 'column-gap': '16px', 'row-gap': '12px'},
+      ),
+      css('.project-text dt').styles(padding: .only(top: 3.px)),
+      css('.project-text dd').styles(margin: .zero),
+    ]),
   ];
 }

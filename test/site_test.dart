@@ -79,13 +79,23 @@ void main() {
         expect(github.attributes['rel'], 'noopener');
       });
 
-      testServer('then no headline word breaks at its hyphen', (tester) async {
+      testServer('then no word of the eyebrow or the headline breaks at its hyphen', (tester) async {
         final response = await _get(tester, path);
 
-        final h1 = response.document!.querySelector('h1')!;
-        final whole = h1.querySelectorAll('.nowrap').map((span) => span.text.trim()).toList();
-        final hyphenated = '${strings.headlineStart} ${strings.headlineEnd}'.split(' ').where((w) => w.contains('-'));
-        expect(whole, containsAll(hyphenated));
+        var checked = 0;
+        for (final (selector, text) in [
+          ('.eyebrow', strings.eyebrow),
+          ('h1', '${strings.headlineStart} ${strings.headlineEnd}'),
+        ]) {
+          final element = response.document!.querySelector(selector)!;
+          final whole = element.querySelectorAll('.nowrap').map((span) => span.text.trim()).toList();
+          final hyphenated = text.split(' ').where((word) => word.contains('-')).toList();
+          expect(whole, containsAll(hyphenated), reason: selector);
+          checked += hyphenated.length;
+        }
+        // Not a test that passes because there was nothing to check (the
+        // French headline has no hyphen, but its eyebrow does).
+        expect(checked, greaterThan(0));
       });
 
       testServer('then the intro line shows its points as separate, unbroken pieces', (tester) async {

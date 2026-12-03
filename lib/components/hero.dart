@@ -14,7 +14,7 @@ class Hero extends StatelessComponent {
   @override
   Component build(BuildContext context) {
     return div(classes: 'intro-text', [
-      p(classes: 'eyebrow', [.text(strings.eyebrow)]),
+      p(classes: 'eyebrow', _wholeHyphenatedWords(strings.eyebrow)),
       h1([
         ..._wholeHyphenatedWords('${strings.headlineStart} '),
         span(classes: 'accent', _wholeHyphenatedWords(strings.headlineEnd)),
@@ -46,9 +46,10 @@ class Hero extends StatelessComponent {
     css('.intro-text', [
       css('&').styles(
         display: .flex,
-        // A little extra space under the headline, on top of the grid's gap. It
-        // moves the contact row and the device down together.
-        margin: .only(bottom: 16.px),
+        // Extra space under the intro line, on top of the grid's gap, so the
+        // contact row starts a new block. It moves the contact row and the
+        // device down together.
+        margin: .only(bottom: 40.px),
         flexDirection: .column,
         gap: .all(28.px),
         raw: {'grid-area': 'text'},
@@ -71,7 +72,8 @@ class Hero extends StatelessComponent {
         raw: {'font-size': 'clamp(40px, 5.4vw, 68px)', 'text-wrap': 'balance'},
       ),
       css('h1 .accent').styles(color: accentColor),
-      css('h1 .nowrap').styles(whiteSpace: .noWrap),
+      // In the eyebrow and the headline.
+      css('.nowrap').styles(whiteSpace: .noWrap),
       css('.lead', [
         css('&').styles(margin: .zero, color: softTextColor, fontSize: 18.px),
         // Phones: one point per line, no dots.

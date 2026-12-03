@@ -6,6 +6,8 @@ class EnglishStrings extends Strings {
   @override
   String get languageCode => 'en';
   @override
+  String get locale => 'en_US';
+  @override
   String get homePath => '/';
   @override
   String get languageName => 'English';
@@ -40,7 +42,7 @@ class EnglishStrings extends Strings {
   String get cvLabel => 'CV';
 
   @override
-  String get stageHeading => 'Selected work';
+  String get stageHeading => 'Apps I built';
   @override
   String get projectChoiceLabel => 'Choose a project';
   @override
