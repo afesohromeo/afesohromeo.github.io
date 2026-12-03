@@ -63,13 +63,7 @@ class ToolsSection extends StatelessComponent {
         flexDirection: .column,
         gap: .all(10.px),
       ),
-      css('h2').styles(
-        margin: .zero,
-        fontFamily: headingFont,
-        fontSize: 36.px,
-        fontWeight: .w700,
-        letterSpacing: (-0.025).em,
-      ),
+      css('h2').combine(sectionTitleStyles),
       css('p').styles(maxWidth: 600.px, margin: .zero, color: softTextColor),
     ]),
     css('.tool-grid').styles(
