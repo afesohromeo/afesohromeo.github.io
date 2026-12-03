@@ -42,7 +42,7 @@ class FrenchStrings extends Strings {
   String get cvLabel => 'CV';
 
   @override
-  String get stageHeading => 'Projets choisis';
+  String get stageHeading => "Applications que j'ai créées";
   @override
   String get projectChoiceLabel => 'Choisir un projet';
   @override

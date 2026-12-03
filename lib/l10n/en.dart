@@ -42,7 +42,7 @@ class EnglishStrings extends Strings {
   String get cvLabel => 'CV';
 
   @override
-  String get stageHeading => 'Selected work';
+  String get stageHeading => 'Apps I built';
   @override
   String get projectChoiceLabel => 'Choose a project';
   @override

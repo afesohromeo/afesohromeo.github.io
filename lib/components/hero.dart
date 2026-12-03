@@ -46,9 +46,10 @@ class Hero extends StatelessComponent {
     css('.intro-text', [
       css('&').styles(
         display: .flex,
-        // A little extra space under the headline, on top of the grid's gap. It
-        // moves the contact row and the device down together.
-        margin: .only(bottom: 16.px),
+        // Extra space under the intro line, on top of the grid's gap, so the
+        // contact row starts a new block. It moves the contact row and the
+        // device down together.
+        margin: .only(bottom: 40.px),
         flexDirection: .column,
         gap: .all(28.px),
         raw: {'grid-area': 'text'},
