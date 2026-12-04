@@ -33,6 +33,10 @@ jobs:
       - name: Analyze
         run: dart analyze --fatal-infos
 
+      # The site's copy of PlusLocate's PRIVACY.md must match it (D-16).
+      - name: Check the PlusLocate privacy policy is current
+        run: dart run tool/privacy/sync_privacy.dart --check
+
       - name: Test
         run: dart test
 
