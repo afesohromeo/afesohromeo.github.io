@@ -10,4 +10,14 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://afesohromeo.github.io/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://afesohromeo.github.io/fr/"/>
   </url>
+  <url>
+    <loc>https://afesohromeo.github.io/pluslocate/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://afesohromeo.github.io/pluslocate/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://afesohromeo.github.io/fr/pluslocate/privacy/"/>
+  </url>
+  <url>
+    <loc>https://afesohromeo.github.io/fr/pluslocate/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://afesohromeo.github.io/pluslocate/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://afesohromeo.github.io/fr/pluslocate/privacy/"/>
+  </url>
 </urlset>

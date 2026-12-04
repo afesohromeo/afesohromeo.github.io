@@ -26,6 +26,7 @@ import 'package:portfolio/components/source_panel_io.dart' as _source_panel_io;
 import 'package:portfolio/components/tools_section.dart' as _tools_section;
 import 'package:portfolio/components/view_source_toggle.dart'
     as _view_source_toggle;
+import 'package:portfolio/pages/privacy_page.dart' as _privacy_page;
 import 'package:portfolio/styles/theme.dart' as _theme;
 
 /// Default [ServerOptions] for use with your Jaspr project.
@@ -83,6 +84,7 @@ ServerOptions get defaultServerOptions => ServerOptions(
     ..._project_panel.ProjectPanel.styles,
     ..._project_stage.ProjectStage.styles,
     ..._slide_controls.SlideControls.styles,
+    ..._privacy_page.PrivacyPage.styles,
   ],
 );
 

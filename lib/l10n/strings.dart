@@ -32,6 +32,12 @@ abstract class Strings {
   String get pageTitle;
   String get pageDescription;
 
+  // The PlusLocate privacy policy page (D-16).
+  /// Where this language's privacy policy lives.
+  String get privacyPath;
+  String get privacyTitle;
+  String get privacyDescription;
+
   String get eyebrow;
   String get headlineStart;
   String get headlineEnd;

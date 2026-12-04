@@ -4,9 +4,16 @@ import 'package:portfolio/portfolio.dart';
 
 /// The logo, the name, the View source switch, and the EN | FR switch.
 class SiteHeader extends StatelessComponent {
-  const SiteHeader({required this.strings, super.key});
+  const SiteHeader({required this.strings, this.pathOf, this.viewSource = true, super.key});
 
   final Strings strings;
+
+  /// This page's address in a language: the EN | FR switch links there. By
+  /// default, the home page.
+  final String Function(Strings language)? pathOf;
+
+  /// Whether to show the View source switch: only pages with code panels.
+  final bool viewSource;
 
   @override
   Component build(BuildContext context) {
@@ -16,7 +23,7 @@ class SiteHeader extends StatelessComponent {
         span([.text('Afesoh Romeo')]),
       ]),
       div(classes: 'header-actions', [
-        ViewSourceToggle(languageCode: strings.languageCode),
+        if (viewSource) ViewSourceToggle(languageCode: strings.languageCode),
         // One link per language. They are links, not buttons: each language is
         // its own page (D-2), so switching is going to another address.
         nav(
@@ -25,7 +32,7 @@ class SiteHeader extends StatelessComponent {
           [
             for (final language in Strings.all)
               a(
-                href: language.homePath,
+                href: pathOf?.call(language) ?? language.homePath,
                 attributes: {
                   'hreflang': language.languageCode,
                   'lang': language.languageCode,

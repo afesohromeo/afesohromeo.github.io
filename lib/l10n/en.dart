@@ -20,6 +20,15 @@ class EnglishStrings extends Strings {
       'and open-source tools for Flutter developers.';
 
   @override
+  String get privacyPath => '/pluslocate/privacy/';
+  @override
+  String get privacyTitle => 'PlusLocate privacy policy';
+  @override
+  String get privacyDescription =>
+      'What the PlusLocate app uses, where it goes, and the choices you have. '
+      'No accounts, no ads, and your saved places stay on your phone.';
+
+  @override
   String get eyebrow => 'Flutter developer · Mobile and full-stack Dart';
   @override
   String get headlineStart => 'I build Flutter apps,';
