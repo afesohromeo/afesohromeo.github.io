@@ -20,6 +20,15 @@ class FrenchStrings extends Strings {
       'Serverpod, et outils open source pour les développeurs Flutter.';
 
   @override
+  String get privacyPath => '/fr/pluslocate/privacy/';
+  @override
+  String get privacyTitle => 'Politique de confidentialité de PlusLocate';
+  @override
+  String get privacyDescription =>
+      "Ce que l'application PlusLocate utilise, où vont ces informations et vos choix. "
+      'Pas de compte, pas de publicité, et vos lieux restent sur votre téléphone.';
+
+  @override
   String get eyebrow => 'Développeur Flutter · Mobile et Dart full-stack';
   @override
   String get headlineStart => 'Je crée des applications Flutter,';
