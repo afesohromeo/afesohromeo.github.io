@@ -13,11 +13,11 @@ class EnglishStrings extends Strings {
   String get languageName => 'English';
 
   @override
-  String get pageTitle => 'Afesoh Romeo, Flutter developer';
+  String get pageTitle => 'Afesoh Romeo, Flutter engineer';
   @override
   String get pageDescription =>
-      'Flutter developer building mobile apps, full-stack Dart with Serverpod, '
-      'and open-source tools for Flutter developers.';
+      'Flutter engineer shipping production apps, full-stack Dart with Serverpod, '
+      'and open-source tools.';
 
   @override
   String get privacyPath => '/pluslocate/privacy/';
@@ -29,14 +29,14 @@ class EnglishStrings extends Strings {
       'No accounts, no ads, and your saved places stay on your phone.';
 
   @override
-  String get eyebrow => 'Flutter developer · Mobile and full-stack Dart';
+  String get eyebrow => 'Flutter Engineer · Full-stack Dart';
   @override
-  String get headlineStart => 'I build Flutter apps,';
+  String get headlineStart => 'I ship Flutter apps,';
   @override
-  String get headlineEnd => 'and open-source tools for Flutter developers.';
+  String get headlineEnd => 'and open-source tools.';
   @override
   List<String> get introPoints => const [
-    'Production mobile apps',
+    'Production apps',
     'Full-stack Dart with Serverpod',
     'AI-assisted development tooling',
   ];
@@ -65,7 +65,7 @@ class EnglishStrings extends Strings {
   @override
   String get stackLabel => 'Stack';
   @override
-  String get liveLinkLabel => 'Open the live app';
+  String get demoLinkLabel => 'Watch the demo video';
   @override
   String get pauseLabel => 'Pause the slideshow';
   @override
@@ -105,7 +105,7 @@ class EnglishStrings extends Strings {
   };
 
   @override
-  String get shippedHeading => 'Also shipped to Google Play';
+  String get shippedHeading => 'Shipped to production';
   @override
   String get builtWithLabel => 'Built with Jaspr, in Dart.';
   @override
@@ -126,7 +126,7 @@ class EnglishStrings extends Strings {
       built:
           'A full-stack Dart app: Flutter, Serverpod 4, PostgreSQL. Each stage '
           'is proven with verified site photos, then approved by the owner.',
-      result: 'Live on the web. Built for the Serverpod hackathon from written specs, test-first.',
+      result: 'Built for the Serverpod hackathon from written specs, test-first.',
       highlights: [
         'Every site photo is taken in the app and checked 8 ways: on the site, real GPS, unchanged, on time.',
         'Each stage lists the evidence it needs; the owner approves it or asks for changes.',

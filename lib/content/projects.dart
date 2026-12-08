@@ -6,7 +6,9 @@ const projects = [
     id: ProjectId.plotwatch,
     name: 'Plotwatch',
     layout: Layout.browserAndPhone,
-    liveUrl: 'https://plotwatch.serverpod.space',
+    browserAddress: 'plotwatch.serverpod.space',
+    // The free hosting on Serverpod Cloud has ended; the video shows the app.
+    demoVideoUrl: 'https://www.youtube.com/watch?v=292rXL_vZCw',
     slides: [Slide('capture'), Slide('verify'), Slide('money'), Slide('overview')],
     stack: ['Flutter (Android, iOS, web)', 'Serverpod 4', 'PostgreSQL', 'Serverpod Cloud', 'GitHub Actions CI'],
   ),

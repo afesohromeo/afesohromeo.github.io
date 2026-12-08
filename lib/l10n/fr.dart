@@ -13,11 +13,11 @@ class FrenchStrings extends Strings {
   String get languageName => 'Français';
 
   @override
-  String get pageTitle => 'Afesoh Romeo, développeur Flutter';
+  String get pageTitle => 'Afesoh Romeo, ingénieur Flutter';
   @override
   String get pageDescription =>
-      'Développeur Flutter : applications mobiles, Dart full-stack avec '
-      'Serverpod, et outils open source pour les développeurs Flutter.';
+      'Ingénieur Flutter : applications en production, Dart full-stack avec '
+      'Serverpod, et outils open source.';
 
   @override
   String get privacyPath => '/fr/pluslocate/privacy/';
@@ -29,14 +29,14 @@ class FrenchStrings extends Strings {
       'Pas de compte, pas de publicité, et vos lieux restent sur votre téléphone.';
 
   @override
-  String get eyebrow => 'Développeur Flutter · Mobile et Dart full-stack';
+  String get eyebrow => 'Ingénieur Flutter · Dart full-stack';
   @override
-  String get headlineStart => 'Je crée des applications Flutter,';
+  String get headlineStart => 'Je livre des applications Flutter,';
   @override
-  String get headlineEnd => 'et des outils open source pour les développeurs Flutter.';
+  String get headlineEnd => 'et des outils open source.';
   @override
   List<String> get introPoints => const [
-    'Applications mobiles en production',
+    'Applications en production',
     'Dart full-stack avec Serverpod',
     'Outils de développement assisté par IA',
   ];
@@ -65,7 +65,7 @@ class FrenchStrings extends Strings {
   @override
   String get stackLabel => 'Technologies';
   @override
-  String get liveLinkLabel => "Ouvrir l'application";
+  String get demoLinkLabel => 'Voir la vidéo de démonstration';
   @override
   String get pauseLabel => 'Mettre le diaporama en pause';
   @override
@@ -106,7 +106,7 @@ class FrenchStrings extends Strings {
   };
 
   @override
-  String get shippedHeading => 'Aussi publiées sur Google Play';
+  String get shippedHeading => 'Mises en production';
   @override
   String get builtWithLabel => 'Construit avec Jaspr, en Dart.';
   @override
@@ -128,9 +128,7 @@ class FrenchStrings extends Strings {
           'Une application Dart full-stack : Flutter, Serverpod 4, PostgreSQL. '
           'Chaque étape est prouvée par des photos vérifiées du chantier, puis '
           'validée par le propriétaire.',
-      result:
-          'En ligne sur le web. Réalisée pour le hackathon Serverpod, à partir '
-          'de spécifications écrites et de tests.',
+      result: 'Réalisée pour le hackathon Serverpod, à partir de spécifications écrites et de tests.',
       highlights: [
         "Chaque photo du chantier est prise dans l'application et vérifiée de 8 façons : "
             'sur le chantier, GPS réel, non modifiée, à temps.',

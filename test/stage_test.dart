@@ -104,14 +104,23 @@ void main() {
         }
       });
 
-      testServer('then Plotwatch links to the live app, opening in a new tab', (tester) async {
+      testServer('then Plotwatch links to its demo video, opening in a new tab', (tester) async {
         final doc = (await get(tester)).document!;
 
-        final link = doc.getElementById('project-plotwatch')!.querySelector('a.live-link')!;
-        expect(link.attributes['href'], 'https://plotwatch.serverpod.space');
+        // Its free hosting has ended, so the video shows it instead.
+        final video = projectById(ProjectId.plotwatch).demoVideoUrl;
+        expect(video, matches(RegExp(r'^https://(www\.youtube\.com/watch\?v=|youtu\.be/|vimeo\.com/)[\w-]+')));
+        final link = doc.getElementById('project-plotwatch')!.querySelector('a.project-link')!;
+        expect(link.attributes['href'], video);
         expect(link.attributes['target'], '_blank');
         expect(link.attributes['rel'], 'noopener');
-        expect(link.text, contains(strings.liveLinkLabel));
+        expect(link.text, contains(strings.demoLinkLabel));
+      });
+
+      testServer('then no project links to its old live address', (tester) async {
+        final body = (await get(tester)).body;
+
+        expect(body, isNot(contains('href="https://plotwatch.serverpod.space')));
       });
     });
   }
