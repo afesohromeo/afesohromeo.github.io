@@ -62,7 +62,7 @@ class DeviceFrame extends StatelessComponent {
   }
 
   Component _browser(Component screenshot) {
-    final address = Uri.parse(project.liveUrl!).host;
+    final address = project.browserAddress ?? '';
     return div(classes: 'browser', [
       // The bar is decoration: screen readers skip it.
       div(

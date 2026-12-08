@@ -37,7 +37,8 @@ class Project {
     required this.layout,
     required this.slides,
     required this.stack,
-    this.liveUrl,
+    this.browserAddress,
+    this.demoVideoUrl,
   });
 
   final ProjectId id;
@@ -52,8 +53,12 @@ class Project {
   /// every language.
   final List<String> stack;
 
-  /// Where visitors can try it, when it's public.
-  final String? liveUrl;
+  /// The address in the browser frame's bar: where the web screenshots were
+  /// taken. Decoration, not a link (the hosting may have ended).
+  final String? browserAddress;
+
+  /// A video of the app in use, linked under the project's text.
+  final String? demoVideoUrl;
 
   /// The screens each slide has, in the order they are drawn: the browser
   /// behind, the phone in front.

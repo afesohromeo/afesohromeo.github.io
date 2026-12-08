@@ -30,7 +30,7 @@ class ProjectPanel extends StatelessComponent {
   @override
   Component build(BuildContext context) {
     final text = strings.project(project.id);
-    final liveUrl = project.liveUrl;
+    final demoVideoUrl = project.demoVideoUrl;
 
     return div(
       id: 'project-${project.id.name}',
@@ -58,12 +58,12 @@ class ProjectPanel extends StatelessComponent {
               ]),
             ]),
           ]),
-          if (liveUrl != null)
+          if (demoVideoUrl != null)
             a(
-              href: liveUrl,
-              classes: 'live-link',
+              href: demoVideoUrl,
+              classes: 'project-link',
               attributes: {'target': '_blank', 'rel': 'noopener'},
-              [.text('${strings.liveLinkLabel} ↗')],
+              [.text('${strings.demoLinkLabel} ↗')],
             ),
         ]),
         div(classes: 'project-device', [
@@ -153,7 +153,7 @@ class ProjectPanel extends StatelessComponent {
           fontSize: 12.px,
         ),
       ]),
-      css('.live-link', [
+      css('.project-link', [
         css('&').styles(
           display: .inlineFlex,
           minHeight: 44.px,

@@ -63,7 +63,9 @@ abstract class Strings {
   String get resultLabel;
   String get highlightsLabel;
   String get stackLabel;
-  String get liveLinkLabel;
+
+  /// The link under a project's text to its demo video.
+  String get demoLinkLabel;
 
   // The slideshow.
   String get pauseLabel;
